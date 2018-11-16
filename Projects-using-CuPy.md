@@ -1,5 +1,19 @@
 
-- [Chainer](https://github.com/chainer/chainer) (Last updated: 2018-09-02) 
-- [Thinc](https://github.com/explosion/thinc) (Last updated: 2018-08-23)
-- [spaCy](https://github.com/explosion/spaCy) (Last updated: 2018-08-26)
-- [pomegranate](https://github.com/jmschrei/pomegranate) (Last updated 2018-08-08)
+- **[Chainer](https://github.com/chainer/chainer)**: A Powerful, Flexible, and Intuitive Framework for Neural Networks
+<!-- Last updated: 2018-09-02 -->
+
+- **[spaCy](https://github.com/explosion/spaCy)**: Industrial-strength Natural Language Processing (NLP) with Python and Cython
+<!-- Last updated: 2018-08-26 -->
+
+- **[Thinc](https://github.com/explosion/thinc)**: Machine Learning library for NLP in Python
+<!-- Last updated: 2018-08-23 -->
+
+- **[pomegranate](https://github.com/jmschrei/pomegranate)**: Fast, flexible and easy to use probabilistic modelling in Python
+<!-- Last updated 2018-08-08 -->
+
+- **[einops](https://github.com/arogozhnikov/einops)**: Flexible and powerful tensor operations for readable and reliable code
+<!-- Last updated 2018-11-16 -->
+
+See [repositories tagged with cupy](https://github.com/search?o=desc&q=cupy&s=stars&type=Repositories) for many other projects using CuPy.
+
+If you want your product to be listed in this page, please file an issue.
