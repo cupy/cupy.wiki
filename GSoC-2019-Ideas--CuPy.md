@@ -18,15 +18,11 @@ The functionality in Numpy for FFT is greater than CuPy, but CuPy is intended to
 
 You need know:
 
-Python
-
-Numpy
-
-Machine learning code basics
-
-Git (optional)
-
-cuDNN (optional)
+* Python
+* Numpy
+* Machine learning code basics
+* Git (optional)
+* cuDNN (optional)
 
 ## First Steps
 
