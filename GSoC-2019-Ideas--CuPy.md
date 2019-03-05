@@ -12,6 +12,8 @@ The functionality in Numpy for FFT is greater than CuPy, but CuPy is intended to
 
 @asi1024
 
+To discuss, please join the [Chainer Slack workspace](https://bit.ly/join-chainer-slack)
+
 ## Difficulty and Requirements
 
 **Medium**
