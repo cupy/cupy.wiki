@@ -33,3 +33,9 @@ Survey the gap between Numpy FFT functions and CuPy FFT functions, and assess wh
 ## Why this is cool
 
 Help bring Numpy syntax coding into the modern age of GPU calculations by adding advanced FFT functions into CuPy. Expand the number of functions available for use on the GPU to allow more code to execute transparently on the GPU. Build relationships with coders in a top tier startup in Japan.
+
+CuPy Benchmark
+
+CuPy coverage of Numpy functions
+
+Cupy automatic fallback to Numpy
