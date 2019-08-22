@@ -1,3 +1,3 @@
 # CuPy automatic fallback to NumPy
 
-- [Final report](https://summerofcode.withgoogle.com/)
+- [Final report (TBA)](https://summerofcode.withgoogle.com/)
