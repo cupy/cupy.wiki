@@ -4,5 +4,5 @@
 
 # GSoC 2019
 
-- [Project ideas](https://github.com/cupy/cupy/wiki/GSoC-2019-Ideas--CuPy)
+- [Project ideas](https://github.com/cupy/cupy/wiki/GSoC-2019-Project--Ideas)
 - [Projects](https://github.com/cupy/cupy/wiki/GSoC-2019-Projects)
