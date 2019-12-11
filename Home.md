@@ -1,5 +1,7 @@
 [Official site](https://cupy.chainer.org/)
 
+[Development policies](https://github.com/cupy/cupy/wiki/Development-policies)
+
 [Projects using CuPy](https://github.com/cupy/cupy/wiki/Projects-using-CuPy)
 
 # GSoC 2019
