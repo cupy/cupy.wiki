@@ -82,7 +82,7 @@ This is very powerful yet difficult to write for general Python programmers.
 
 In this project, you will implement a decorator (or whatever) with which users can define a custom CUDA kernel with Python language.
 
-See [numba.cuda.jit](https://numba.pydata.org/numba-doc/latest/cuda-reference/kernel.html) for a quick view of what this feature is.
+See [`numba.cuda.jit`](https://numba.pydata.org/numba-doc/latest/cuda-reference/kernel.html) for a quick view of what this feature is.
 
 ## Mentors
 
@@ -97,8 +97,8 @@ Requirements:
 * Basic knowledge of program transformation theory
 
 ## First Steps
-* Learn cupy.RawKernel implementation in CuPy.
-* Learn numba.cuda.jit.
+* Learn `cupy.RawKernel` implementation in CuPy.
+* Learn `numba.cuda.jit`.
 * Discuss the design with the mentor.
 * Implement it.
 
