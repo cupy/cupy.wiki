@@ -11,6 +11,7 @@ Kenichi Maehashi (@kmaehashi)
 ## Difficulty and Requirements
 
 Difficulty: Easy to Medium
+
 Requirements: 
 You need to have knowledge or experience with:
 
@@ -34,6 +35,7 @@ Akifumi Imanishi (@asi1024)
 
 ## Difficulty and Requirements
 Difficulty: Hard
+
 Requirements:
 * Python
 * NumPy API
@@ -67,7 +69,6 @@ Difficulty: Hard
 
 ## First Steps
 - Understand CuPy device API, memory allocation and Elementwise, Reduction kernels.
-- 
 
 ## Why this is cool
 This will allow using multiple GPUs in single CuPy operations increasing performance. 
@@ -89,16 +90,17 @@ Akifumi Imanishi (@asi1024)
 
 ## Difficulty and Requirements
 Difficulty: Hard
+
 Requirements:
 * Python
 * CUDA
 * Basic knowledge of program transformation theory
 
 ## First Steps
-Learn cupy.RawKernel implementation in CuPy.
-Learn numba.cuda.jit.
-Discuss the design with the mentor.
-Implement it.
+* Learn cupy.RawKernel implementation in CuPy.
+* Learn numba.cuda.jit.
+* Discuss the design with the mentor.
+* Implement it.
 
 ## Why this is cool
 The feature allows users to write CUDA kernel in Python language.  This improves usability.
@@ -118,8 +120,8 @@ Akifumi Imanishi (@asi1024)
 
 ## Difficulty and Requirements
 Difficulty: Easy to Medium
+
 Requirements: 
-You need to have knowledge or experience with:
 
 * Python
 * NumPy API
