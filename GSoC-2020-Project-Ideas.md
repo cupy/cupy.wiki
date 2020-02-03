@@ -47,7 +47,7 @@ Requirements:
 Gufunc describes how the operation is broadcasted.  While there can be multiple ways to parallelize a gufunc in GPU, ...
 
 
-# Out-of-core memory support to deal with arrays larger than GPU memory in Elementwise and reduction operations.
+# Out-of-core memory management for CuPy arrays
 
 ## Description
 To load/store large array directly from/to CPU or to use multiple GPU in an operation.
