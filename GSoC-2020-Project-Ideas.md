@@ -44,7 +44,8 @@ Requirements:
 
 
 ## Why this is cool
-Gufunc describes how the operation is broadcasted.  While there can be multiple ways to parallelize a gufunc in GPU, ...
+Gufunc describes how the operation is broadcasted.  While there can be multiple ways to parallelize a gufunc in GPU. This also increases the versatility of several NumPy routines as new options such as perform calculations only on certain axes will be allowed.
+
 
 
 # Out-of-core memory support to deal with arrays larger than GPU memory in Elementwise and reduction operations.
