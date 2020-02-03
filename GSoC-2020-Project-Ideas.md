@@ -44,7 +44,7 @@ Requirements:
 
 
 ## Why this is cool
-Gufunc describes how the operation is broadcasted.  While there can be multiple ways to parallelize a gufunc in GPU, ...
+Gufunc describes how the operation is broadcasted.  While there can be multiple ways to parallelize a gufunc in GPU. Moreover, this will allow several CuPy functions to support new options such as computation in certain axes without needing to modify the specific function code.
 
 
 # Out-of-core memory management for CuPy arrays
