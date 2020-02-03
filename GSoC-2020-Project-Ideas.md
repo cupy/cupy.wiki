@@ -52,6 +52,12 @@ To load/store large array directly from/to CPU or to use multiple GPU in an oper
 
 In this project, you will modify cupy to use several GPUs at the same time and schedule the appropriate data transfers to effectively overlap with computation. Moreover, you will have to figure out the correct mapping of the N-d arrays to the memory space of several GPUs.
 
+Requirements:
+- CUDA kernel programming
+- Python
+- C++
+- Solid knowledge of parallel computing and memory management.
+
 ## Mentors
 
 @emcastillo 
@@ -60,7 +66,8 @@ In this project, you will modify cupy to use several GPUs at the same time and s
 Difficulty: Hard
 
 ## First Steps
-Device API, memory allocation and Elementwise, Reduction kernels.
+- Understand CuPy device API, memory allocation and Elementwise, Reduction kernels.
+- 
 
 ## Why this is cool
 This will allow using multiple GPUs in single CuPy operations increasing performance. 
