@@ -1,3 +1,10 @@
+## NumPy compatibility policies
+
+* Follow only the latest version of NumPy/SciPy with regard to compatibility. The same goes for removed features: if some feature is moved in NumPy, the feature will also be removed from CuPy.
+
+  * If NumPy begins to raise DeprecationWarning, CuPy should follow that. However, when CuPy fails to do so, it will not place an extra deprecation period after the feature is finally removed from NumPy.
+
+
 ## API
 
 * Keyword-only arguments are preferred over positional in principle, because they're more tolerant to API change.
