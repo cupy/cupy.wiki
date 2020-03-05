@@ -139,7 +139,7 @@ Look at the Numpy functions that are not yet implemented in CuPy, and prioritize
 
 ## Methodology
 We expect you to implement the routines in a way that they take advantage of the GPU compute model rather than just copy-pasting NumPy source code. Routines have to be properly documented and with the required tests.
-Furthermore, we also request to do a performance comparison with NumPy using `cupyx.time.repeat` to avoid merging low-quality routines. We expect quality over quantity.
+Furthermore, we also request to do a performance comparison with NumPy using `cupyx.time.repeat` to avoid merging poorly-performant routines. We expect quality over quantity.
 
 ## Why this is cool
 Get in-depth knowledge of Numpy functionality. Learn to implement standard mathematical functions in cuDNN for maximum speed. Build relationships with coders in a top tier startup in Japan.
