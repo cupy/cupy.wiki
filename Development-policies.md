@@ -32,7 +32,7 @@ Here are PEP8 recommendations we follow but not tested automatically:
          * Warnings
     * The same goes for feature removals: if some feature is removed from the upstream projects, the corresponding one will also be removed from CuPy.
         * If the upstream projects begin to raise `DeprecationWarning`, CuPy will follow that. However, when CuPy fails to do so, it will not place an extra deprecation period after the feature is finally removed from the upstream projects.
-* Stable releases of CuPy will not follow API changes in the upstream projects.
+* Stable releases of CuPy will not follow API changes in the upstream projects, except for fixes needed to address bugs.
 * Exceptions to the rules above (e.g., due to the technical limitation or performance considerations) should be documented in the [Difference between CuPy and NumPy](https://docs-cupy.chainer.org/en/latest/reference/difference.html).
 
 For development branch (`master`), features not released yet (i.e., only in the development branch of the upstream projects) can be merged only if:
