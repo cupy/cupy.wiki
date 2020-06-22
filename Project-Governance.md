@@ -1,5 +1,3 @@
-(TBD)
-
 |Role|Membership Type|Team|Privileges|
 |----|---------------|----|----------|
 |Admins|Owner|comitters|Admin, Push, CI Trigger|
