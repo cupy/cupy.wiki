@@ -17,7 +17,7 @@
 - **[pynvvl](https://github.com/mitmul/pynvvl)**: Python wrapper of NVIDIA Video Loader (NVVL) with CuPy for fast video loading with Python
 <!-- Last updated 2018-11-16 -->
 
-- **[RAPIDS](https://github.com/rapidsai/)**: Open GPU Data Science
+- **[NVIDIA RAPIDS](https://github.com/rapidsai/)**: Open GPU Data Science
 
 See [repositories tagged with cupy](https://github.com/search?o=desc&q=cupy&s=stars&type=Repositories) for many other projects using CuPy.
 
