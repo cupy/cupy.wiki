@@ -17,8 +17,8 @@
 - **[pynvvl](https://github.com/mitmul/pynvvl)**: Python wrapper of NVIDIA Video Loader (NVVL) with CuPy for fast video loading with Python
 <!-- Last updated 2018-11-16 -->
 
-- **[cuSignal](https://github.com/rapidsai/cusignal)**: the RAPIDS ecosystem for GPU accelerated signal processing
+- **[RAPIDS](https://github.com/rapidsai/)**: Open GPU Data Science
 
 See [repositories tagged with cupy](https://github.com/search?o=desc&q=cupy&s=stars&type=Repositories) for many other projects using CuPy.
 
-If you want your product to be listed in this page, please file an issue.
+If you want your product to be listed on this page, please file an issue.
