@@ -1,4 +1,4 @@
-|Role|Membership Type|Team|Privileges|
+|Role|Org. Membership Type|Org. Team|Privileges|
 |----|---------------|----|----------|
 |Admins|Owner|comitters|Admin, Push, CI Trigger|
 |Comitter|Member|comitters|Push, CI Trigger|
