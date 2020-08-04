@@ -15,7 +15,6 @@ Here are conventions not covered by the documentation above:
 
 * Others
   * Use list/generator comprehension instead of map/filter.
-  * List all documented APIs to `__all__` in every module (note: currently work in progress: #3420)
   * Use `with nogil` only when necessary, with comments.
 
 Here are PEP8 recommendations we follow but not tested automatically:
