@@ -19,6 +19,8 @@
 
 - **[3d-ken-burns](https://github.com/sniklaus/3d-ken-burns)**: 3D Ken Burns Effect from a Single Image using PyTorch
 
+- **[vaex](https://github.com/vaexio/vaex)**: High Performance Data Visualization
+
 See [repositories tagged with cupy](https://github.com/search?o=desc&q=cupy&s=stars&type=Repositories) and [Dependents](https://github.com/cupy/cupy/network/dependents) for many other projects using CuPy.
 
 If you want your product to be listed on this page, please file an issue.
