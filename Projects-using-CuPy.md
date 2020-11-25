@@ -21,6 +21,8 @@
 
 - **[vaex](https://github.com/vaexio/vaex)**: High Performance Data Visualization
 
+- **[turboSETI](https://github.com/UCBerkeleySETI/turbo_seti]**: Python based SETI search algorithm
+
 See [repositories tagged with cupy](https://github.com/search?o=desc&q=cupy&s=stars&type=Repositories) and [Dependents](https://github.com/cupy/cupy/network/dependents) for many other projects using CuPy.
 
 If you want your product to be listed on this page, please file an issue.
