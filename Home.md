@@ -1,22 +1,22 @@
-[Official site](https://cupy.dev)
+# CuPy
 
-# Development
+* [Projects using CuPy](https://github.com/cupy/cupy/wiki/Projects-using-CuPy)
+* [Development policies](https://github.com/cupy/cupy/wiki/Development-policies)
 
-[Development policies](https://github.com/cupy/cupy/wiki/Development-policies)
+## Google Summer of Code (GSoC)
 
-[Projects using CuPy](https://github.com/cupy/cupy/wiki/Projects-using-CuPy)
-
-# GSoC
-
-## 2021
+### 2021
 
 - [Project ideas](https://github.com/cupy/cupy/wiki/GSoC-2021-Project-Ideas)
 
-## 2020
+### 2020
 
 - [Project ideas](https://github.com/cupy/cupy/wiki/GSoC-2020-Project-Ideas)
+- Projects
+    - [CuPy coverage of NumPy functions](https://summerofcode.withgoogle.com/archive/2020/projects/5856911817179136/)
 
-## 2019
+### 2019
 
 - [Project ideas](https://github.com/cupy/cupy/wiki/GSoC-2019-Project-Ideas)
-- [Projects](https://github.com/cupy/cupy/wiki/GSoC-2019-Projects)
+- Projects
+    - [CuPy automatic fallback to NumPy](https://summerofcode.withgoogle.com/archive/2019/projects/4602167011311616/) ([Final Report](https://github.com/cupy/cupy/wiki/GSoC-2019-Projects))
