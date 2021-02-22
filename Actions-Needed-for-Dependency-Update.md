@@ -5,7 +5,8 @@ TODO: add task lists when dropping support for outdated dependencies.
 # CUDA
 
 ```
-Tasks:
+## [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
+
 - [ ] Read [CUDA Release Notes](https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/index.html).
 - [ ] Update CUDA driver in Linux (Jenkins) / Windows (FlexCI) test infrastructure (ask @kmaehashi).
 - [ ] Update chainer-test to test the CUDA version.
@@ -32,7 +33,8 @@ Tasks:
 # CUDA Libraries (cuTENSOR / NCCL / cuDNN)
 
 ```
-Tasks:
+## [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
+
 - [ ] Read Release Notes ([cuTENSOR](https://docs.nvidia.com/cuda/cutensor/index.html#changelog) / [cuDNN](https://docs.google.com/document/d/1NA1fg-Lqub44dIaArvBdKhrmw4VSYYCmP2cvd8O648k/edit#) / [NCCL](https://docs.nvidia.com/deeplearning/sdk/nccl-release-notes/index.html).
 - [ ] Update chainer-test to test version.
 - [ ] Update the library installer.
@@ -48,7 +50,8 @@ Tasks:
 # Python
 
 ```
-Tasks:
+## [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
+
 - [ ] Read Release Notes
 - [ ] Update chainer-test to use test against new Python version. (note: Some Python libraries may not be supported with the newer versions of Python. In that case you should also limit the library version.)
 - [ ] Wheel distribution
@@ -64,7 +67,8 @@ Tasks:
 # Cython
 
 ```
-Tasks:
+## [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
+
 - [ ] Read [ChangeLog](http://docs.cython.org/en/latest/src/changes.html).
 - [ ] Update chainer-test to use test against new version.
 - [ ] Wheel distribution
@@ -79,7 +83,8 @@ Tasks:
 # Other Python Libraries (NumPy, SciPy, ...)
 
 ```
-Tasks:
+## [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
+
 - [ ] Read Release Notes.
 - [ ] Update chainer-test to test against the version.
 - [ ] Update documentation
