@@ -16,7 +16,7 @@ TODO: add task lists when dropping support for outdated dependencies.
 - [ ] Update bundled FP16 header files.
   - [ ] Copy FP16 header files to `cupy/core/include/cupy/_cuda/`, then update `cupy/core/core.pyx` to use it.
   - [ ] Backport.
-- [ ] Update the library installer
+- [ ] Update library installer.
   - [ ] Fix `cupyx/tools/install_library.py`.
   - [ ] Backport.
 - [ ] Wheel distribution
@@ -24,8 +24,8 @@ TODO: add task lists when dropping support for outdated dependencies.
   - [ ] Add new Python matrix to the Jenkins job configuration (other_cupy_release_builder).
   - [ ] Ask PyPI team to increase the limit.
 - [ ] Documentation
-  - [ ] Update Requirements section in [Installtion Guide](https://docs.cupy.dev/en/latest/install.html).
-  - [ ] Add new wheel package to `README.md`.
+  - [ ] Add new wheel package to [Installtion Guide](https://docs.cupy.dev/en/latest/install.html) and `README.md`. Update requirements in the installation guide.
+  - [ ] Backport.
   - [ ] Add new wheel package to the [website](https://cupy.dev).
 - [ ] Implement new features using the version, if any.
 ```
