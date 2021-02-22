@@ -1,24 +1,59 @@
+These issue templates are used as a TODO list for the dependency upgrade.
+
 # CUDA
 
 ```
 Tasks:
 - [ ] Read [CUDA Release Notes](https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/index.html).
 - [ ] Update CUDA driver in Linux (Jenkins) / Windows (FlexCI) test infrastructure (ask @kmaehashi).
-- [ ] Update chainer-test to include the CUDA version.
+- [ ] Update chainer-test to test the CUDA version.
 - [ ] Update compute capability support.
   - [ ] Check [NVRTC Reference (--gpu-architecture option)](https://docs.nvidia.com/cuda/nvrtc/index.html#group__options) and change the minimum value of supported compute capability defined in [cupy/cuda/compiler.py](https://github.com/cupy/cupy/blob/master/cupy/cuda/compiler.py) if needed.
-  - [ ] Backport
+  - [ ] Backport.
 - [ ] Update bundled FP16 header files.
   - [ ] Copy FP16 header files to `cupy/core/include/cupy/_cuda/`, then update `cupy/core/core.pyx` to use it.
-  - [ ] Backport
+  - [ ] Backport.
 - [ ] Update the library installer
-  - [ ] Fix `cupyx/tools/install_library.py`
-  - [ ] Backport
+  - [ ] Fix `cupyx/tools/install_library.py`.
+  - [ ] Backport.
 - [ ] Wheel distribution
-  - [ ] Update cupy-release-tools
-  - [ ] Ask PyPI team to increase the limit
+  - [ ] Update cupy-release-tools.
+  - [ ] Add new Python matrix to the Jenkins job configuration (other_cupy_release_builder).
+  - [ ] Ask PyPI team to increase the limit.
 - [ ] Documentation
-  - [ ] Update Requirmenets section in [Installtion Guide](https://docs.cupy.dev/en/latest/install.html)
+  - [ ] Update Requirmenets section in [Installtion Guide](https://docs.cupy.dev/en/latest/install.html).
   - [ ] Add new wheel package to `README.md`.
   - [ ] Add new wheel package to the [website](https://cupy.dev).
+- [ ] Implement new features using the version, if any.
+```
+
+# CUDA Libraries (cuTENSOR / NCCL / cuDNN)
+
+```
+Tasks:
+- [ ] Read Release Notes ([cuTENSOR](https://docs.nvidia.com/cuda/cutensor/index.html#changelog) / [cuDNN](https://docs.google.com/document/d/1NA1fg-Lqub44dIaArvBdKhrmw4VSYYCmP2cvd8O648k/edit#) / [NCCL](https://docs.nvidia.com/deeplearning/sdk/nccl-release-notes/index.html).
+- [ ] Update chainer-test to test version.
+- [ ] Update the library installer.
+  - [ ] Fix `cupyx/tools/install_library.py`.
+  - [ ] Backport.
+- [ ] Wheel distribution
+  - [ ] Update cupy-release-tools.
+- [ ] Documentation
+  - [ ] Update Requirmenets section in [Installtion Guide](https://docs.cupy.dev/en/latest/install.html)
+- [ ] Implement new features using the version, if any.
+```
+
+# Python
+
+```
+- [ ] Read Release Notes
+- [ ] Update chainer-test to use test against new Python version. (note: Some Python libraries may not be supported with the newer versions of Python. In that case you should also limit the library version.)
+- [ ] Wheel distribution
+  - [ ] Update cupy-release-tools.
+  - [ ] Add new Python matrix to the Jenkins job configuration (other_cupy_release_builder).
+- [ ] Documentation
+  - [ ] Update Requirmenets section in [Installtion Guide](https://docs.cupy.dev/en/latest/install.html)
+- [ ] Update CuPy codebase.
+  - [ ] Update package Classifier in `setup.py`.
+  - [ ] Backport.
 ```
