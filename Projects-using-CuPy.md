@@ -23,7 +23,7 @@
 
 - **[turboSETI](https://github.com/UCBerkeleySETI/turbo_seti)**: Python based SETI search algorithm
 
-- **[pyqtgraph](https://github.com/pyqtgraph/pyqtgraph)**: A pure-Python graphics library for PyQt5/PyQt6/PySide2/PySide6
+- **[PyQtGraph](https://github.com/pyqtgraph/pyqtgraph)**: A pure-Python graphics library for PyQt5/PyQt6/PySide2/PySide6
 
 See [repositories tagged with cupy](https://github.com/search?o=desc&q=cupy&s=stars&type=Repositories) and [Dependents](https://github.com/cupy/cupy/network/dependents) for many other projects using CuPy.
 
