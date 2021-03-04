@@ -1,7 +1,7 @@
 |Role|Org. Membership Type|Org. Team|Privileges|
 |----|---------------|----|----------|
-|Admins|Owner|comitters|Admin, Push, CI Trigger|
-|Comitter|Member|comitters|Push, CI Trigger|
+|Admins|Owner|@cupy/maintainers, @cupy/code-owners|Admin, Push, CI Trigger|
+|Comitter|Member|@cupy/external-committers, @cupy/code-owners|Push, CI Trigger|
 |Reviewer|Member|-|CI Trigger|
 
 Members of CuPy organization are required to:
