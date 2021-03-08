@@ -14,7 +14,7 @@ Here are conventions not covered by the documentation above:
   * Use `'` instead of `"` for string literals, except for docstrings and strings containing `'`.
 
 * Others
-  * Use list/generator comprehension instead of map/filter.
+  * Use list/generator comprehension instead of `map()` or `filter()`.
   * Use `with nogil` only when necessary, with comments.
 
 Here are PEP8 recommendations we follow but not tested automatically:
