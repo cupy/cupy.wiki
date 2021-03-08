@@ -23,6 +23,9 @@ Requirements:
 
 Look at the NumPy/SciPy functions that are not yet implemented in CuPy, and prioritize that list by which functions you think will be most helpful and used.
 
+* https://docs.cupy.dev/en/stable/reference/comparison.html
+* https://github.com/cupy/cupy/issues?q=is%3Aopen+is%3Aissue+label%3Acontribution-welcome
+
 ### Methodology
 
 We expect you to implement the routines in a way that they take advantage of the GPU compute model rather than just copy-pasting NumPy source code. Routines have to be properly documented and with the required tests. Furthermore, we also request to do a performance comparison with NumPy using `cupyx.time.repeat` to avoid merging poorly-performant routines. We expect quality over quantity.
