@@ -1,6 +1,6 @@
 See also: https://docs.cupy.dev/en/latest/contribution.html#tips-for-developers
 
-### Debugging CuPy Library Preloading Behavior
+### Checking CuPy Library Preloading Behavior
 
 ```
 $ pip install -e . -vvv
