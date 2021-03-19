@@ -2,7 +2,7 @@ See also: https://docs.cupy.dev/en/latest/contribution.html#tips-for-developers
 
 ### Checking CuPy Library Preloading Behavior
 
-```
+```py
 $ pip install -e . -vvv
 
 $ mkdir cupy/.data
