@@ -2,7 +2,9 @@ The expected audience of this document is CuPy developers.
 
 ```
 $ pip install -e . -vvv
+
 $ mkdir cupy/.data
+
 $ cat << '_EOF_' > cupy/.data/_wheel.json
 {
     "cuda": "11.0",
@@ -12,6 +14,7 @@ $ cat << '_EOF_' > cupy/.data/_wheel.json
     }
 }
 _EOF_
+
 $ python
 >>> import cupy
 >>> print(cupy._environment._get_preload_logs())
