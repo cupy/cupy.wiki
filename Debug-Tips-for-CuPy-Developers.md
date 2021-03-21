@@ -13,6 +13,14 @@ $ cat << '_EOF_' > cupy/.data/_wheel.json
     "cudnn": {
         "version": "8.1.1",
         "filename": "libcudnn.so.8.1.1"
+    },
+    "cutensor": {
+        "version": "1.2.2",
+        "filename": "libcutensor.so.1.2.2"
+    },
+    "nccl": {
+        "version": "2.8.4",
+        "filename": "libnccl.so.2.8.4"
     }
 }
 _EOF_
