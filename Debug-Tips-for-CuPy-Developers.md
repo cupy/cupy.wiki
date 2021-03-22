@@ -10,6 +10,7 @@ $ mkdir cupy/.data
 $ cat << '_EOF_' > cupy/.data/_wheel.json
 {
     "cuda": "11.0",
+    "packaging": "pip",
     "cudnn": {
         "version": "8.1.1",
         "filename": "libcudnn.so.8.1.1"
