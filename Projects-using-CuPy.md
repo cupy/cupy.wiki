@@ -25,6 +25,8 @@
 
 - **[PyQtGraph](https://github.com/pyqtgraph/pyqtgraph)**: A pure-Python graphics library for PyQt5/PyQt6/PySide2/PySide6
 
+- **[PyLops](https://github.com/PyLops/pylops)**: A Linear-Operator Library for Python
+
 See [repositories tagged with cupy](https://github.com/search?o=desc&q=cupy&s=stars&type=Repositories) and [Dependents](https://github.com/cupy/cupy/network/dependents) for many other projects using CuPy.
 
 If you want your product to be listed on this page, please file an issue.
