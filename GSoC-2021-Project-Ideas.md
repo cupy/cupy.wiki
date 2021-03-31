@@ -33,3 +33,7 @@ We expect you to implement the routines in a way that they take advantage of the
 ### Why this is cool
 
 Your contribution will help everyone in the Python/CUDA ecosystem as CuPy being one of the important building blocks for major projects like [NVIDIA RAPIDS], [spaCy], and [more](https://github.com/cupy/cupy/wiki/Projects-using-CuPy). You will also get in-depth knowledge of NumPy/SciPy functionality and specifications.
+
+### Note for registration
+
+On the student registration form, please prefix your title with `CuPy: XXXXXXXXXXXX` and choose `N/A` for NumFOCUS proposal tag, which has only ten slots and CuPy is not listed on it. It's there just for filtering proposals easier.
