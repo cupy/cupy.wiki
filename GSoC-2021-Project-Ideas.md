@@ -10,10 +10,6 @@ CuPy covers many of the functions that are provided by NumPy/SciPy, but not all 
 
 @takagi
 
-### Capacity
-
-We will have a student because of our limited resources.
-
 ### Difficulty and Requirements
 
 Difficulty: Easy to Medium
@@ -22,6 +18,10 @@ Requirements:
 * Python 3
 * Experience in NumPy/SciPy API
 * Understanding of the CUDA semantics (e.g., use of CUDA Toolkit APIs, host/device synchronization)
+
+### Capacity
+
+We will have a student because of our limited resources.
 
 ### First Steps
 
