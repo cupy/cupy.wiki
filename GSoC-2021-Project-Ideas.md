@@ -21,7 +21,7 @@ Requirements:
 
 ### Capacity
 
-We will have a student because of our limited resources. It's also because of GSoC scheme where students are paid stipends. Of course, if you are interested in contributing to opensources (as opposed to GSoC itsef), it's highly welcome. We can discuss your idea deeper than usual with your proposal.
+We will have a student approved for GSoC. It's because of GSoC's scheme where students are paid stipends. Of course, if you are interested in contributing to opensources (as opposed to GSoC itsef), it's highly welcome. We can discuss your idea deeper than usual with your proposal.
 
 ### First Steps
 
