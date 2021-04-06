@@ -12,6 +12,7 @@ Here are conventions not covered by the documentation above:
   * Use `tuple` for a static list instead of `list`, e.g. `for item in ('a', 'b', 'c'):`.
   * Do not instantiate an empty list or dict using `list()` or `dict()`. Use `[]` or `{}` for consistency.
   * Use `'` instead of `"` for string literals, except for docstrings and strings containing `'`.
+  * Use f-strings instead of `str.format`.
 
 * Others
   * Use list/generator comprehension instead of `map()` or `filter()`.
