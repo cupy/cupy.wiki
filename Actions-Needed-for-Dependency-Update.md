@@ -43,6 +43,7 @@ TODO: add task lists when dropping support for outdated dependencies.
   - [ ] Backport.
 - [ ] Documentation
   - [ ] Update Requirements section in [Installtion Guide](https://docs.cupy.dev/en/latest/install.html)
+  - [ ] Backport.
 - [ ] Implement new features using the version, if any.
 ```
 
