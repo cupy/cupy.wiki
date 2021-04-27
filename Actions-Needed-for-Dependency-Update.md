@@ -41,8 +41,6 @@ TODO: add task lists when dropping support for outdated dependencies.
 - [ ] Update the library installer.
   - [ ] Fix `cupyx/tools/install_library.py`.
   - [ ] Backport.
-- [ ] Wheel distribution
-  - [ ] Update cupy-release-tools.
 - [ ] Documentation
   - [ ] Update Requirements section in [Installtion Guide](https://docs.cupy.dev/en/latest/install.html)
 - [ ] Implement new features using the version, if any.
