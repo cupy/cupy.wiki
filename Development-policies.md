@@ -14,6 +14,9 @@ Here are conventions not covered by the documentation above:
   * Use `'` instead of `"` for string literals, except for docstrings and strings containing `'`.
   * Use f-strings instead of `str.format`.
 
+* Tests
+  * Do not use `testing.gpu` marker for new test codes. Some existing tests are annotated with `testing.gpu` for historical reasons, but such markers can be removed upon refactoring.
+
 * Others
   * Use list/generator comprehension instead of `map()` or `filter()`.
   * Use `with nogil` only when necessary, with comments.
