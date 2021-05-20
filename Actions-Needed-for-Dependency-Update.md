@@ -103,6 +103,9 @@ TODO: add task lists when dropping support for outdated dependencies.
 
 - [ ] Read Release Notes.
 - [ ] Update chainer-test to test against the version.
+- [ ] For NumPy/SciPy, update requirements in `setup.py`.
+  - [ ] Update the pinned upper bound version (see #4773)
+  - [ ] Backport.
 - [ ] Update documentation
   - [ ] Update Requirements section in [Installtion Guide](https://docs.cupy.dev/en/latest/install.html). The baseline version must be updated in the development branch.
   - [ ] Backport. Do not update the baseline version in backport.
