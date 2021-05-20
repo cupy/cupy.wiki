@@ -22,8 +22,25 @@ TODO: add task lists when dropping support for outdated dependencies.
   - [ ] Backport.
 - [ ] Wheel distribution
   - [ ] Update cupy-release-tools.
+  - [ ] Backport.
   - [ ] Add new Python matrix to the Jenkins job configuration (other_cupy_release_builder).
   - [ ] Ask PyPI team to increase the limit.
+- [ ] Documentation
+  - [ ] Add new wheel package to [Installtion Guide](https://docs.cupy.dev/en/latest/install.html) and `README.md`. Update requirements in the installation guide.
+  - [ ] Backport.
+  - [ ] Add new wheel package to the [website](https://cupy.dev).
+- [ ] Implement new features using the version, if any.
+```
+
+# ROCm
+
+```
+## [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
+
+- [ ] Read [ROCm Release Notes](https://rocmdocs.amd.com/en/latest/Current_Release_Notes/Current-Release-Notes.html).
+- [ ] Wheel distribution
+  - [ ] Update cupy-release-tools.
+  - [ ] Backport.
 - [ ] Documentation
   - [ ] Add new wheel package to [Installtion Guide](https://docs.cupy.dev/en/latest/install.html) and `README.md`. Update requirements in the installation guide.
   - [ ] Backport.
