@@ -15,7 +15,7 @@ TODO: add task lists when dropping support for outdated dependencies.
   - [ ] Check [NVCC Reference (--generate-code)](https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html#options-for-steering-gpu-code-generation-generate-code) and change the list of architectures in [cupy_setup_build.py](https://github.com/cupy/cupy/blob/master/cupy_setup_build.py) (`_arch_list`) if needed.
   - [ ] Backport.
 - [ ] Update bundled FP16 header files.
-  - [ ] Copy FP16 header files to `cupy/core/include/cupy/_cuda/`, then update `cupy/core/core.pyx` to use it.
+  - [ ] Copy FP16 header files to `cupy/_core/include/cupy/_cuda/`, then update `cupy/_core/core.pyx` to use it.
   - [ ] Backport.
 - [ ] Update library installer.
   - [ ] Fix `cupyx/tools/install_library.py`.
