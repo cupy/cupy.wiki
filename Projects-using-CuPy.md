@@ -28,6 +28,8 @@
 
 - **[Microsoft DeepSpeed](https://github.com/microsoft/DeepSpeed)**: Deep learning optimization library that makes distributed training easy, efficient, and effective
 
+- **[Ray](https://github.com/ray-project/ray/)**: An open source framework that provides a simple, universal API for building distributed applications.
+
 See [repositories tagged with cupy](https://github.com/search?o=desc&q=cupy&s=stars&type=Repositories) and [Dependents](https://github.com/cupy/cupy/network/dependents) for many other projects using CuPy.
 
 If you want your product to be listed on this page, please file an issue.
