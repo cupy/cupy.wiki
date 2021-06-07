@@ -20,6 +20,7 @@ Here are conventions not covered by the documentation above:
 * Others
   * Use list/generator comprehension instead of `map()` or `filter()`.
   * Use `with nogil` only when necessary, with comments.
+  * `import cupy` should not call any CUDA API. This is a requirement to support multiprocessing (CUDA context cannot be initialized before forking).
 
 Here are PEP8 recommendations we follow but not tested automatically:
 
