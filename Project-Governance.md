@@ -1,6 +1,6 @@
 |Role|Org. Membership Type|Org. Team|Privileges|
 |----|---------------|----|----------|
-|Admins|Owner|@cupy/maintainers, @cupy/code-owners|Admin, Push, CI Trigger|
+|Admin|Owner|@cupy/maintainers, @cupy/code-owners|Admin, Push, CI Trigger|
 |Comitter|Member|@cupy/external-committers, @cupy/code-owners|Push, CI Trigger|
 |Reviewer|Member|-|CI Trigger|
 
