@@ -1,7 +1,11 @@
 # CuPy
 
 * [Projects using CuPy](https://github.com/cupy/cupy/wiki/Projects-using-CuPy)
+
+## Development
+
 * [Development policies](https://github.com/cupy/cupy/wiki/Development-policies)
+* [Actions Needed for Dependency Update](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
 
 ## Google Summer of Code (GSoC)
 
