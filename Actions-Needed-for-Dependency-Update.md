@@ -25,7 +25,7 @@ TODO: add task lists when dropping support for outdated dependencies.
   - [ ] Backport.
   - [ ] Ask PyPI team to increase the limit.
 - [ ] Documentation
-  - [ ] Add new wheel package to [Installtion Guide](https://docs.cupy.dev/en/latest/install.html) and `README.md`. Update requirements in the installation guide.
+  - [ ] Add new wheel package to [Installation Guide](https://docs.cupy.dev/en/latest/install.html) and `README.md`. Update requirements in the installation guide.
   - [ ] Backport.
   - [ ] Add new wheel package to the [website](https://cupy.dev).
 - [ ] Implement new features using the version, if any.
@@ -41,7 +41,7 @@ TODO: add task lists when dropping support for outdated dependencies.
   - [ ] Update cupy-release-tools.
   - [ ] Backport.
 - [ ] Documentation
-  - [ ] Add new wheel package to [Installtion Guide](https://docs.cupy.dev/en/latest/install.html) and `README.md`. Update requirements in the installation guide.
+  - [ ] Add new wheel package to [Installation Guide](https://docs.cupy.dev/en/latest/install.html) and `README.md`. Update requirements in the installation guide.
   - [ ] Backport.
   - [ ] Add new wheel package to the [website](https://cupy.dev).
 - [ ] Implement new features using the version, if any.
@@ -58,7 +58,7 @@ TODO: add task lists when dropping support for outdated dependencies.
   - [ ] Fix `cupyx/tools/install_library.py`.
   - [ ] Backport.
 - [ ] Documentation
-  - [ ] Update Requirements section in [Installtion Guide](https://docs.cupy.dev/en/latest/install.html)
+  - [ ] Update Requirements section in [Installation Guide](https://docs.cupy.dev/en/latest/install.html)
   - [ ] Backport.
 - [ ] Implement new features using the version, if any.
 ```
@@ -74,7 +74,7 @@ TODO: add task lists when dropping support for outdated dependencies.
   - [ ] Update cupy-release-tools.
   - [ ] Add new Python matrix to the Jenkins job configuration (other_cupy_release_builder).
 - [ ] Documentation
-  - [ ] Update Requirements section in [Installtion Guide](https://docs.cupy.dev/en/latest/install.html)
+  - [ ] Update Requirements section in [Installation Guide](https://docs.cupy.dev/en/latest/install.html)
 - [ ] Update CuPy codebase.
   - [ ] Update package Classifier in `setup.py`.
   - [ ] Backport.
@@ -91,7 +91,7 @@ TODO: add task lists when dropping support for outdated dependencies.
   - [ ] Update cupy-release-tools.
 - [ ] Update `cupy_setup_build.py` and documentation if the upgrade is mandatory.
   - [ ] Change the minimum version in `cupy_setup_build.py`.
-  - [ ] Update Requirements section in [Installtion Guide](https://docs.cupy.dev/en/latest/install.html).
+  - [ ] Update Requirements section in [Installation Guide](https://docs.cupy.dev/en/latest/install.html).
   - [ ] Backport (only when needed, as this changes the users' requirement)
 - [ ] Update CuPy codebase (if needed) and backport.
 ```
@@ -107,7 +107,7 @@ TODO: add task lists when dropping support for outdated dependencies.
   - [ ] Update the pinned upper bound version (see #4773)
   - [ ] Backport.
 - [ ] Update documentation
-  - [ ] Update Requirements section in [Installtion Guide](https://docs.cupy.dev/en/latest/install.html). The baseline version must be updated in the development branch.
+  - [ ] Update Requirements section in [Installation Guide](https://docs.cupy.dev/en/latest/install.html). The baseline version must be updated in the development branch.
   - [ ] Backport. Do not update the baseline version in backport.
 - [ ] Update CuPy codebase (if needed) and backport.
 ```
