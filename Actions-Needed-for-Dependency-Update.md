@@ -108,6 +108,7 @@ TODO: add task lists when dropping support for outdated dependencies.
   - [ ] Backport.
 - [ ] Update documentation
   - [ ] Update Requirements section in [Installation Guide](https://docs.cupy.dev/en/latest/install.html). The baseline version must be updated in the development branch.
+  - [ ] Update `docs/requirements.txt` to use the latest versions.
   - [ ] Backport. Do not update the baseline version in backport.
 - [ ] Update CuPy codebase (if needed) and backport.
 ```
