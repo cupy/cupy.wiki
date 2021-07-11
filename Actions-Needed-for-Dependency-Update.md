@@ -8,8 +8,8 @@ TODO: add task lists when dropping support for outdated dependencies.
 ## [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
 
 - [ ] Read [CUDA Release Notes](https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/index.html).
-- [ ] Update CUDA driver in Linux (Jenkins) / Windows (FlexCI) test infrastructure (ask @kmaehashi).
-- [ ] Update chainer-test to test the CUDA version.
+- [ ] Update CUDA driver in FlexCI (Linux/Windows) test infrastructure (ask @kmaehashi).
+- [ ] Add FlexCI configuration for the CUDA version.
 - [ ] Update compute capability support.
   - [ ] Check [NVRTC Reference (--gpu-architecture option)](https://docs.nvidia.com/cuda/nvrtc/index.html#group__options) and change the maximum value of supported compute capability defined in [cupy/cuda/compiler.py](https://github.com/cupy/cupy/blob/master/cupy/cuda/compiler.py) (`_nvrtc_max_compute_capability`) if needed.
   - [ ] Check [NVCC Reference (--generate-code)](https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html#options-for-steering-gpu-code-generation-generate-code) and change the list of architectures in [cupy_setup_build.py](https://github.com/cupy/cupy/blob/master/cupy_setup_build.py) (`_arch_list`) if needed.
