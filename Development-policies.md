@@ -14,6 +14,9 @@ Here are conventions not covered by the documentation above:
   * Use `'` instead of `"` for string literals, except for docstrings and strings containing `'`.
   * Use f-strings instead of `str.format`.
 
+* Docstrings
+  * Use NumPy-style documentation. Currently, most functions are using Google-style but we will gradually migrate to the NumPy-style. (see https://github.com/cupy/cupy/issues/5437)
+
 * Tests
   * Do not use `testing.gpu` marker for new test codes. Some existing tests are annotated with `testing.gpu` for historical reasons, but such markers can be removed upon refactoring.
 
