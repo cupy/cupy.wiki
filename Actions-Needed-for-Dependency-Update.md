@@ -23,7 +23,6 @@ TODO: add task lists when dropping support for outdated dependencies.
 - [ ] Wheel distribution
   - [ ] Update cupy-release-tools.
   - [ ] Backport.
-  - [ ] Ask PyPI team to increase the limit.
 - [ ] Documentation
   - [ ] Add new wheel package to [Installation Guide](https://docs.cupy.dev/en/latest/install.html) and `README.md`. Update requirements in the installation guide.
   - [ ] Backport.
