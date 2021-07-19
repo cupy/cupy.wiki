@@ -7,6 +7,7 @@ Here are conventions not covered by the documentation above:
 * Naming
   * Do not prefix local variables with `_` (e.g., `_op` is invalid).
   * Prefix `_` for undocumented internal objects.
+    * Public CuPy submodules should not have public imports, e.g. `import warnings` should be `import warnings as _warnings`.
 
 * Literals
   * Use `tuple` for a static list instead of `list`, e.g. `for item in ('a', 'b', 'c'):`.
