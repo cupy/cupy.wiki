@@ -22,6 +22,7 @@ TODO: add task lists when dropping support for outdated dependencies.
   - [ ] Backport.
 - [ ] Wheel distribution
   - [ ] Update cupy-release-tools.
+  - [ ] Add the package to [duplicate detection](https://github.com/cupy/cupy/blob/master/cupy/_environment.py).
   - [ ] Backport.
 - [ ] Documentation
   - [ ] Add new wheel package to [Installation Guide](https://docs.cupy.dev/en/latest/install.html) and `README.md`. Update requirements in the installation guide.
