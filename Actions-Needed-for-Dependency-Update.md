@@ -70,6 +70,7 @@ TODO: add task lists when dropping support for outdated dependencies.
 ## [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
 
 - [ ] Read Release Notes
+- [ ] Ask fastrlock to release wheels (e.g., https://github.com/scoder/fastrlock/issues/11)
 - [ ] Update chainer-test to use test against new Python version. (note: Some Python libraries may not be supported with the newer versions of Python. In that case you should also limit the library version.)
 - [ ] Wheel distribution
   - [ ] Update cupy-release-tools.
