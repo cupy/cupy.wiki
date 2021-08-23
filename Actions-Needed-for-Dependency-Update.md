@@ -28,7 +28,7 @@ TODO: add task lists when dropping support for outdated dependencies.
   - [ ] Add new wheel package to [Installation Guide](https://docs.cupy.dev/en/latest/install.html) and `README.md`. Update requirements in the installation guide.
   - [ ] Backport.
   - [ ] Add new wheel package to the [website](https://cupy.dev).
-- [ ] Implement new features using the version, if any.
+- [ ] Implement or create an issue to support new features, if applicable.
 ```
 
 # ROCm
@@ -45,7 +45,7 @@ TODO: add task lists when dropping support for outdated dependencies.
   - [ ] Add new wheel package to [Installation Guide](https://docs.cupy.dev/en/latest/install.html) and `README.md`. Update requirements in the installation guide.
   - [ ] Backport.
   - [ ] Add new wheel package to the [website](https://cupy.dev).
-- [ ] Implement new features using the version, if any.
+- [ ] Implement or create an issue to support new features, if applicable.
 ```
 
 # CUDA Libraries (cuTENSOR / cuSPARSEL / NCCL / cuDNN)
