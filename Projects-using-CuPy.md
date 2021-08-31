@@ -8,8 +8,6 @@
 
 - **[einops](https://github.com/arogozhnikov/einops)**: Flexible and powerful tensor operations for readable and reliable code
 
-- **[pynvvl](https://github.com/mitmul/pynvvl)**: Python wrapper of NVIDIA Video Loader (NVVL) with CuPy for fast video loading with Python
-
 - **[NVIDIA RAPIDS](https://github.com/rapidsai/)**: Open GPU Data Science
 
 - **[NVTabular](https://github.com/NVIDIA/NVTabular)**: Feature engineering and preprocessing library for tabular data
@@ -30,4 +28,4 @@
 
 - **[Ray](https://github.com/ray-project/ray/)**: An open source framework that provides a simple, universal API for building distributed applications.
 
-See [repositories tagged with cupy](https://github.com/search?o=desc&q=cupy&s=stars&type=Repositories) and [Dependents](https://github.com/cupy/cupy/network/dependents) for many other projects using CuPy.
+See [repositories tagged with cupy](https://github.com/search?o=desc&q=cupy&s=stars&type=Repositories) and [Dependents](https://github.com/cupy/cupy/network/dependents) to explore more projects using CuPy.
