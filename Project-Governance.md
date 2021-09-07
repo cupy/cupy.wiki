@@ -18,7 +18,7 @@ The following CIs are integrated to pull-requests.
   * ReadTheDocs (`docs/readthedocs.org:cupy`): test that the docs can be built correctly.
 * Manual
   * Jenkins: run unit tests.
-  * pfnCI (a.k.a. "FlexCI") (`pfn-public-ci/*`): run unit tests on Windows.
+  * pfnCI (a.k.a. "FlexCI") (`pfn-public-ci/*`): run unit tests on CUDA 11.4+ / Windows.
 
 Reviewers (or higher) can trigger "Manual" CIs by using a "trigger phrase" in pull-requests. Please do not trigger CIs regardlessly; although the test environment is carefully isolated, we don't want to run malicious code in our infrastructure.
 
@@ -29,3 +29,5 @@ Trigger phrases are:
 * `/test`: trigger pfnCI only
 
 To trigger CIs, the visibility of the [CuPy organization membership](https://github.com/orgs/cupy/people) must be [set to Public](https://docs.github.com/en/github/setting-up-and-managing-your-github-user-account/publicizing-or-hiding-organization-membership).
+
+Currently we are migrating CUDA tests from Jenkins to pfnCI.
