@@ -37,6 +37,7 @@ TODO: add task lists when dropping support for outdated dependencies.
 ## [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
 
 - [ ] Read [ROCm Release Notes](https://rocmdocs.amd.com/en/latest/Current_Release_Notes/Current-Release-Notes.html).
+- [ ] Add FlexCI configuration for the ROCm version.
 - [ ] Wheel distribution
   - [ ] Update cupy-release-tools.
   - [ ] Add the package to [duplicate detection](https://github.com/cupy/cupy/blob/master/cupy/_environment.py).
@@ -54,7 +55,8 @@ TODO: add task lists when dropping support for outdated dependencies.
 ## [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
 
 - [ ] Read Release Notes ([cuTENSOR](https://docs.nvidia.com/cuda/cutensor/index.html#changelog) / [cuSPARSELt](https://docs.nvidia.com/cuda/cusparselt/release_notes.html) / [cuDNN](https://docs.nvidia.com/deeplearning/cudnn/release-notes/index.html) / [NCCL](https://docs.nvidia.com/deeplearning/sdk/nccl-release-notes/index.html)).
-- [ ] Update chainer-test to test version.
+- [ ] Update chainer-test to test the version.
+- [ ] Update FlexCI configuration to test the version.
 - [ ] Update the library installer.
   - [ ] Fix `cupyx/tools/install_library.py`.
   - [ ] Backport.
