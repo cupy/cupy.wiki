@@ -58,7 +58,7 @@ TODO: add task lists when dropping support for outdated dependencies.
 - [ ] Update chainer-test to test the version.
 - [ ] Update FlexCI configuration to test the version. 
   - [ ] Fix `.pfnci/linux/tests/cuda114.Dockerfile`.
-  - [ ] Backport. #5747
+  - [ ] Backport.
 - [ ] Update the library installer.
   - [ ] Fix `cupyx/tools/install_library.py`.
   - [ ] Backport.
