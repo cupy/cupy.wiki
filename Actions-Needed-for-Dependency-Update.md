@@ -49,7 +49,7 @@ TODO: add task lists when dropping support for outdated dependencies.
 - [ ] Implement or create an issue to support new features, if applicable.
 ```
 
-# CUDA Libraries (cuTENSOR / cuSPARSEL / NCCL / cuDNN)
+# CUDA Libraries (cuTENSOR / cuSPARSELt / NCCL / cuDNN)
 
 ```
 ## [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
