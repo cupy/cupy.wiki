@@ -8,6 +8,7 @@
 
 * [Project Governance](Project-Governance)
 * [Development Policies](Development-policies)
+* [Actions Needed for Dependency Update](Actions-Needed-for-Dependency-Update)
 * [Debug Tips for CuPy Developers](Debug-Tips-for-CuPy-Developers)
 
 ### Google Summer of Code (GSoC)
