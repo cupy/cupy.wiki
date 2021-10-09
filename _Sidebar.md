@@ -10,7 +10,7 @@
 * [Development Policies](Development-policies)
 * [Debug Tips for CuPy Developers](Debug-Tips-for-CuPy-Developers)
 
-### Google Summber of Code
+### Google Summer of Code (GSoC)
 
 #### 2021
 
