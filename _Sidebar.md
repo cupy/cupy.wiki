@@ -12,3 +12,20 @@
 
 ### Google Summber of Code
 
+#### 2021
+
+- [Project ideas](https://github.com/cupy/cupy/wiki/GSoC-2021-Project-Ideas)
+- Projects
+    - [Extending CuPy coverage of SciPy functions](https://summerofcode.withgoogle.com/projects/#5038485037121536) ([Final Report](https://povinsahu1909.github.io/blog/GSoC'21-Final-Report.html))
+
+#### 2020
+
+- [Project ideas](https://github.com/cupy/cupy/wiki/GSoC-2020-Project-Ideas)
+- Projects
+    - [CuPy coverage of NumPy functions](https://summerofcode.withgoogle.com/archive/2020/projects/5856911817179136/)
+
+#### 2019
+
+- [Project ideas](https://github.com/cupy/cupy/wiki/GSoC-2019-Project-Ideas)
+- Projects
+    - [CuPy automatic fallback to NumPy](https://summerofcode.withgoogle.com/archive/2019/projects/4602167011311616/) ([Final Report](https://github.com/cupy/cupy/wiki/GSoC-2019-Projects))
