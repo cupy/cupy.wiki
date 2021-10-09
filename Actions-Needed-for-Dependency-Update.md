@@ -55,9 +55,8 @@ TODO: add task lists when dropping support for outdated dependencies.
 ## [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
 
 - [ ] Read Release Notes ([cuTENSOR](https://docs.nvidia.com/cuda/cutensor/index.html#changelog) / [cuSPARSELt](https://docs.nvidia.com/cuda/cusparselt/release_notes.html) / [cuDNN](https://docs.nvidia.com/deeplearning/cudnn/release-notes/index.html) / [NCCL](https://docs.nvidia.com/deeplearning/sdk/nccl-release-notes/index.html)).
-- [ ] Update chainer-test to test the version.
 - [ ] Update FlexCI configuration to test the version. 
-  - [ ] Fix `.pfnci/linux/tests/cuda114.Dockerfile`.
+  - [ ] Fix `.pfnci/matirx.yaml`
   - [ ] Backport.
 - [ ] Update the library installer.
   - [ ] Fix `cupyx/tools/install_library.py`.
@@ -75,10 +74,10 @@ TODO: add task lists when dropping support for outdated dependencies.
 
 - [ ] Read Release Notes
 - [ ] Ask fastrlock to release wheels (e.g., https://github.com/scoder/fastrlock/issues/11)
-- [ ] Update chainer-test to use test against new Python version. (note: Some Python libraries may not be supported with the newer versions of Python. In that case you should also limit the library version.)
+- [ ] Update FlexCI schema/matrix to run test against new Python version. (note: Some Python libraries may not be supported with the newer versions of Python. In that case you should also limit the library version.)
 - [ ] Wheel distribution
   - [ ] Update cupy-release-tools.
-  - [ ] Add new Python matrix to the Jenkins job configuration (other_cupy_release_builder).
+  - [ ] Add new Python matrix to the Jenkins job configuration for ROCm build (`other_cupy_release_builder`).
 - [ ] Documentation
   - [ ] Update Requirements section in [Installation Guide](https://docs.cupy.dev/en/latest/install.html)
 - [ ] Update CuPy codebase.
@@ -92,7 +91,7 @@ TODO: add task lists when dropping support for outdated dependencies.
 ## [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
 
 - [ ] Read [ChangeLog](http://docs.cython.org/en/latest/src/changes.html).
-- [ ] Update chainer-test to use test against new version.
+- [ ] Update FlexCI schema/matrix to use test against new version.
 - [ ] Wheel distribution
   - [ ] Update cupy-release-tools.
 - [ ] Update `cupy_setup_build.py` and documentation if the upgrade is mandatory.
@@ -108,7 +107,7 @@ TODO: add task lists when dropping support for outdated dependencies.
 ## [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
 
 - [ ] Read Release Notes.
-- [ ] Update chainer-test to test against the version.
+- [ ] Update FlexCI schema/matrix to test against the version.
 - [ ] For NumPy/SciPy, update requirements in `setup.py`.
   - [ ] Update the pinned upper bound version (see #4773)
   - [ ] Backport.
