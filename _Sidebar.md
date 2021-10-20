@@ -17,7 +17,7 @@
 
 - [Project ideas](https://github.com/cupy/cupy/wiki/GSoC-2021-Project-Ideas)
 - Projects
-    - [Extending CuPy coverage of SciPy functions](https://summerofcode.withgoogle.com/projects/#5038485037121536) ([Final Report](https://povinsahu1909.github.io/blog/GSoC'21-Final-Report.html))
+    - [Extending CuPy coverage of SciPy functions](https://summerofcode.withgoogle.com/archive/2021/projects/5686473654796288/) ([Final Report](https://povinsahu1909.github.io/blog/GSoC'21-Final-Report.html))
 
 #### 2020
 
