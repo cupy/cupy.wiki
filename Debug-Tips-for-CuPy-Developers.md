@@ -2,30 +2,42 @@ See also: https://docs.cupy.dev/en/latest/contribution.html#tips-for-developers
 
 ### Checking CuPy Library Preloading Behavior
 
-```py
-$ pip install -e . -vvv
-
-$ mkdir cupy/.data
-
-$ cat << '_EOF_' > cupy/.data/_wheel.json
+```sh
+pip install -e . -vvv
+mkdir cupy/.data
+cat << '_EOF_' > cupy/.data/_wheel.json
 {
-    "cuda": "11.0",
+    "cuda": "11.3",
     "packaging": "pip",
-    "cudnn": {
-        "version": "8.1.1",
-        "filename": "libcudnn.so.8.1.1"
-    },
     "cutensor": {
-        "version": "1.2.2",
-        "filename": "libcutensor.so.1.2.2"
+        "version": "1.3.1",
+        "filenames": [
+            "libcutensor.so.1.3.1"
+        ]
     },
     "nccl": {
-        "version": "2.8.4",
-        "filename": "libnccl.so.2.8.4"
+        "version": "2.9.9",
+        "filenames": [
+            "libnccl.so.2.9.9"
+        ]
+    },
+    "cudnn": {
+        "version": "8.2.4",
+        "filenames": [
+            "libcudnn.so.8.2.4",
+            "libcudnn_ops_infer.so.8.2.4",
+            "libcudnn_ops_train.so.8.2.4",
+            "libcudnn_cnn_infer.so.8.2.4",
+            "libcudnn_cnn_train.so.8.2.4",
+            "libcudnn_adv_infer.so.8.2.4",
+            "libcudnn_adv_train.so.8.2.4"
+        ]
     }
 }
 _EOF_
+```
 
+```console
 $ python
 >>> import cupy
 >>> print(cupy._environment._get_preload_logs())
