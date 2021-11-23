@@ -1,4 +1,8 @@
-### Linux CI
+* [Environment Coverage](https://github.com/cupy/cupy/blob/master/.pfnci/coverage.md)
+
+## CUDA
+
+### Linux
 
 Unit Tests:
 
@@ -24,7 +28,7 @@ Misc:
 * [cupy.linux.array-api](https://ci.preferred.jp/cupy.linux.array-api/) [➕](https://ci.preferred.jp/p/create_job?project_id=184) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=184)
 * [cupy.linux.cuda-head](https://ci.preferred.jp/cupy.linux.cuda-head/) [➕](https://ci.preferred.jp/p/create_job?project_id=193) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=193)
 
-### Windows CI
+### Windows
 
 Unit Tests:
 
@@ -35,3 +39,10 @@ Unit Tests:
 * [cupy.win.cuda113](https://ci.preferred.jp/cupy.win.cuda113/) [➕](https://ci.preferred.jp/p/create_job?project_id=189) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=189) (not active yet)
 * [cupy.win.cuda114](https://ci.preferred.jp/cupy.win.cuda114/) [➕](https://ci.preferred.jp/p/create_job?project_id=190) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=190) (not active yet)
 * [cupy.win.cuda115](https://ci.preferred.jp/cupy.win.cuda115/) [➕](https://ci.preferred.jp/p/create_job?project_id=206) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=206) (not active yet)
+
+
+## ROCm
+
+* [master](https://jenkins.preferred.jp/job/chainer/job/cupy_master/)
+* [stable](https://jenkins.preferred.jp/job/chainer/job/cupy_master/)
+* [pull-request](https://jenkins.preferred.jp/job/chainer/job/cupy_pr/)
