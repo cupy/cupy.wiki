@@ -34,3 +34,4 @@ Unit Tests:
 * [cupy.win.cuda112](https://ci.preferred.jp/cupy.win.cuda112/) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=188) (not active yet)
 * [cupy.win.cuda113](https://ci.preferred.jp/cupy.win.cuda113/) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=189) (not active yet)
 * [cupy.win.cuda114](https://ci.preferred.jp/cupy.win.cuda114/) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=190) (not active yet)
+* [cupy.win.cuda115](https://ci.preferred.jp/cupy.win.cuda115/) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=206) (not active yet)
