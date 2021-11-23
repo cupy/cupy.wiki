@@ -1,5 +1,3 @@
-Only for maintainers.
-
 ### Linux CI
 
 Unit Tests:
