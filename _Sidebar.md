@@ -10,6 +10,7 @@
 * [Development Policies](Development-policies)
 * [Actions Needed for Dependency Update](Actions-Needed-for-Dependency-Update)
 * [Debug Tips for CuPy Developers](Debug-Tips-for-CuPy-Developers)
+* [CI Management UI](CI-Management-UI)
 
 ### Google Summer of Code (GSoC)
 
