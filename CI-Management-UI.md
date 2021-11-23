@@ -2,37 +2,36 @@
 
 Unit Tests:
 
-* [cupy.linux.cuda102](https://ci.preferred.jp/cupy.linux.cuda102/) [➕](https://ci.preferred.jp/p/edit_project?project_id=183) [⚙️](https://ci.preferred.jp/p/create_job?project_id=183)
-* [cupy.linux.cuda102.multi](https://ci.preferred.jp/cupy.linux.cuda102.multi/) [➕](https://ci.preferred.jp/p/edit_project?project_id=199) [⚙️](https://ci.preferred.jp/p/create_job?project_id=199)
-* [cupy.linux.cuda110](https://ci.preferred.jp/cupy.linux.cuda110/) [➕](https://ci.preferred.jp/p/edit_project?project_id=182) [⚙️](https://ci.preferred.jp/p/create_job?project_id=182)
-* [cupy.linux.cuda110.multi](https://ci.preferred.jp/cupy.linux.cuda110.multi/) [➕](https://ci.preferred.jp/p/edit_project?project_id=200) [⚙️](https://ci.preferred.jp/p/create_job?project_id=200)
-* [cupy.linux.cuda111](https://ci.preferred.jp/cupy.linux.cuda111/) [➕](https://ci.preferred.jp/p/edit_project?project_id=181) [⚙️](https://ci.preferred.jp/p/create_job?project_id=181)
-* [cupy.linux.cuda111.multi](https://ci.preferred.jp/cupy.linux.cuda111.multi/) [➕](https://ci.preferred.jp/p/edit_project?project_id=201) [⚙️](https://ci.preferred.jp/p/create_job?project_id=201)
-* [cupy.linux.cuda112](https://ci.preferred.jp/cupy.linux.cuda112/) [➕](https://ci.preferred.jp/p/edit_project?project_id=180) [⚙️](https://ci.preferred.jp/p/create_job?project_id=180)
-* [cupy.linux.cuda112.multi](https://ci.preferred.jp/cupy.linux.cuda112.multi/) [➕](https://ci.preferred.jp/p/edit_project?project_id=202) [⚙️](https://ci.preferred.jp/p/create_job?project_id=202)
-* [cupy.linux.cuda113](https://ci.preferred.jp/cupy.linux.cuda113/) [➕](https://ci.preferred.jp/p/edit_project?project_id=179) [⚙️](https://ci.preferred.jp/p/create_job?project_id=179)
-* [cupy.linux.cuda113.multi](https://ci.preferred.jp/cupy.linux.cuda113.multi/) [➕](https://ci.preferred.jp/p/edit_project?project_id=203) [⚙️](https://ci.preferred.jp/p/create_job?project_id=203)
-* [cupy.linux.cuda114](https://ci.preferred.jp/cupy.linux.cuda114/) [➕](https://ci.preferred.jp/p/edit_project?project_id=174) [⚙️](https://ci.preferred.jp/p/create_job?project_id=174)
-* [cupy.linux.cuda114.multi](https://ci.preferred.jp/cupy.linux.cuda114.multi/) [➕](https://ci.preferred.jp/p/edit_project?project_id=204) [⚙️](https://ci.preferred.jp/p/create_job?project_id=204)
-* [cupy.linux.cuda115](https://ci.preferred.jp/cupy.linux.cuda115/) [➕](https://ci.preferred.jp/p/edit_project?project_id=197) [⚙️](https://ci.preferred.jp/p/create_job?project_id=197)
-* [cupy.linux.cuda115.multi](https://ci.preferred.jp/cupy.linux.cuda115.multi/) [➕](https://ci.preferred.jp/p/edit_project?project_id=198) [⚙️](https://ci.preferred.jp/p/create_job?project_id=198)
+* [cupy.linux.cuda102](https://ci.preferred.jp/cupy.linux.cuda102/) [➕](https://ci.preferred.jp/p/create_job?project_id=183) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=183)
+* [cupy.linux.cuda102.multi](https://ci.preferred.jp/cupy.linux.cuda102.multi/) [➕](https://ci.preferred.jp/p/create_job?project_id=199) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=199)
+* [cupy.linux.cuda110](https://ci.preferred.jp/cupy.linux.cuda110/) [➕](https://ci.preferred.jp/p/create_job?project_id=182) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=182)
+* [cupy.linux.cuda110.multi](https://ci.preferred.jp/cupy.linux.cuda110.multi/) [➕](https://ci.preferred.jp/p/create_job?project_id=200) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=200)
+* [cupy.linux.cuda111](https://ci.preferred.jp/cupy.linux.cuda111/) [➕](https://ci.preferred.jp/p/create_job?project_id=181) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=181)
+* [cupy.linux.cuda111.multi](https://ci.preferred.jp/cupy.linux.cuda111.multi/) [➕](https://ci.preferred.jp/p/create_job?project_id=201) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=201)
+* [cupy.linux.cuda112](https://ci.preferred.jp/cupy.linux.cuda112/) [➕](https://ci.preferred.jp/p/create_job?project_id=180) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=180)
+* [cupy.linux.cuda112.multi](https://ci.preferred.jp/cupy.linux.cuda112.multi/) [➕](https://ci.preferred.jp/p/create_job?project_id=202) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=202)
+* [cupy.linux.cuda113](https://ci.preferred.jp/cupy.linux.cuda113/) [➕](https://ci.preferred.jp/p/create_job?project_id=179) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=179)
+* [cupy.linux.cuda113.multi](https://ci.preferred.jp/cupy.linux.cuda113.multi/) [➕](https://ci.preferred.jp/p/create_job?project_id=203) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=203)
+* [cupy.linux.cuda114](https://ci.preferred.jp/cupy.linux.cuda114/) [➕](https://ci.preferred.jp/p/create_job?project_id=174) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=174)
+* [cupy.linux.cuda114.multi](https://ci.preferred.jp/cupy.linux.cuda114.multi/) [➕](https://ci.preferred.jp/p/create_job?project_id=204) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=204)
+* [cupy.linux.cuda115](https://ci.preferred.jp/cupy.linux.cuda115/) [➕](https://ci.preferred.jp/p/create_job?project_id=197) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=197)
+* [cupy.linux.cuda115.multi](https://ci.preferred.jp/cupy.linux.cuda115.multi/) [➕](https://ci.preferred.jp/p/create_job?project_id=198) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=198)
 
 Misc:
 
-* [cupy.linux.cuda-example](https://ci.preferred.jp/cupy.linux.cuda-example/) [➕](https://ci.preferred.jp/p/edit_project?project_id=192) [⚙️](https://ci.preferred.jp/p/create_job?project_id=192)
-* [cupy.linux.cuda-rapids](https://ci.preferred.jp/cupy.linux.cuda-rapids/) [➕](https://ci.preferred.jp/p/edit_project?project_id=185) [⚙️](https://ci.preferred.jp/p/create_job?project_id=185)
-* [cupy.linux.array-api](https://ci.preferred.jp/cupy.linux.array-api/) [➕](https://ci.preferred.jp/p/edit_project?project_id=184) [⚙️](https://ci.preferred.jp/p/create_job?project_id=184)
-* [cupy.linux.cuda-head](https://ci.preferred.jp/cupy.linux.cuda-head/) [➕](https://ci.preferred.jp/p/edit_project?project_id=193) [⚙️](https://ci.preferred.jp/p/create_job?project_id=193)
+* [cupy.linux.cuda-example](https://ci.preferred.jp/cupy.linux.cuda-example/) [➕](https://ci.preferred.jp/p/create_job?project_id=192) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=192)
+* [cupy.linux.cuda-rapids](https://ci.preferred.jp/cupy.linux.cuda-rapids/) [➕](https://ci.preferred.jp/p/create_job?project_id=185) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=185)
+* [cupy.linux.array-api](https://ci.preferred.jp/cupy.linux.array-api/) [➕](https://ci.preferred.jp/p/create_job?project_id=184) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=184)
+* [cupy.linux.cuda-head](https://ci.preferred.jp/cupy.linux.cuda-head/) [➕](https://ci.preferred.jp/p/create_job?project_id=193) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=193)
 
 ### Windows CI
 
 Unit Tests:
 
-* [cupy.win.cuda102](https://ci.preferred.jp/cupy.win.cuda102/) [➕](https://ci.preferred.jp/p/edit_project?project_id=178) [⚙️](https://ci.preferred.jp/p/create_job?project_id=178)
-* [cupy.win.cuda110](https://ci.preferred.jp/cupy.win.cuda110/) [➕](https://ci.preferred.jp/p/edit_project?project_id=186) [⚙️](https://ci.preferred.jp/p/create_job?project_id=186) (not active yet)
-* [cupy.win.cuda111](https://ci.preferred.jp/cupy.win.cuda111/) [➕](https://ci.preferred.jp/p/edit_project?project_id=187) [⚙️](https://ci.preferred.jp/p/create_job?project_id=187) (not active yet)
-* [cupy.win.cuda112](https://ci.preferred.jp/cupy.win.cuda112/) [➕](https://ci.preferred.jp/p/edit_project?project_id=188) [⚙️](https://ci.preferred.jp/p/create_job?project_id=188) (not active yet)
-* [cupy.win.cuda113](https://ci.preferred.jp/cupy.win.cuda113/) [➕](https://ci.preferred.jp/p/edit_project?project_id=189) [⚙️](https://ci.preferred.jp/p/create_job?project_id=189) (not active yet)
-* [cupy.win.cuda114](https://ci.preferred.jp/cupy.win.cuda114/) [➕](https://ci.preferred.jp/p/edit_project?project_id=190) [⚙️](https://ci.preferred.jp/p/create_job?project_id=190) (not active yet)
-* [cupy.win.cuda115](https://ci.preferred.jp/cupy.win.cuda115/) [➕](https://ci.preferred.jp/p/edit_project?project_id=206) [⚙️](https://ci.preferred.jp/p/create_job?project_id=206) (not active yet)
-
+* [cupy.win.cuda102](https://ci.preferred.jp/cupy.win.cuda102/) [➕](https://ci.preferred.jp/p/create_job?project_id=178) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=178)
+* [cupy.win.cuda110](https://ci.preferred.jp/cupy.win.cuda110/) [➕](https://ci.preferred.jp/p/create_job?project_id=186) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=186) (not active yet)
+* [cupy.win.cuda111](https://ci.preferred.jp/cupy.win.cuda111/) [➕](https://ci.preferred.jp/p/create_job?project_id=187) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=187) (not active yet)
+* [cupy.win.cuda112](https://ci.preferred.jp/cupy.win.cuda112/) [➕](https://ci.preferred.jp/p/create_job?project_id=188) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=188) (not active yet)
+* [cupy.win.cuda113](https://ci.preferred.jp/cupy.win.cuda113/) [➕](https://ci.preferred.jp/p/create_job?project_id=189) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=189) (not active yet)
+* [cupy.win.cuda114](https://ci.preferred.jp/cupy.win.cuda114/) [➕](https://ci.preferred.jp/p/create_job?project_id=190) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=190) (not active yet)
+* [cupy.win.cuda115](https://ci.preferred.jp/cupy.win.cuda115/) [➕](https://ci.preferred.jp/p/create_job?project_id=206) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=206) (not active yet)
