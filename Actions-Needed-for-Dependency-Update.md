@@ -56,7 +56,7 @@ TODO: add task lists when dropping support for outdated dependencies.
 
 - [ ] Read Release Notes ([cuTENSOR](https://docs.nvidia.com/cuda/cutensor/index.html#changelog) / [cuSPARSELt](https://docs.nvidia.com/cuda/cusparselt/release_notes.html) / [cuDNN](https://docs.nvidia.com/deeplearning/cudnn/release-notes/index.html) / [NCCL](https://docs.nvidia.com/deeplearning/sdk/nccl-release-notes/index.html)).
 - [ ] Update FlexCI configuration to test the version. 
-  - [ ] Fix `.pfnci/matirx.yaml`
+  - [ ] Fix `.pfnci/schema.yaml` and `.pfnci/matirx.yaml`
   - [ ] Backport.
 - [ ] Update the library installer.
   - [ ] Fix `cupyx/tools/install_library.py`.
