@@ -48,5 +48,24 @@ File libcudnn.so.8.1.1 could not be found
 Trying to load libcudnn.so.8.1.1 from default search path
 Library cudnn could not be preloaded: libcudnn.so.8.1.1: cannot open shared object file: No such file or directory
 Not preloading cutensor
+```
 
+### Testing FlexCI Dispatcher
+
+Use the example payload:
+
+```json
+{
+    "action": "created",
+    "comment": {
+        "body": "/test head",
+        "author_association": "MEMBER"
+    },
+    "repository": {
+        "full_name": "cupy/cupy"
+    },
+    "issue": {
+        "number": 6228
+    }
+}
 ```
