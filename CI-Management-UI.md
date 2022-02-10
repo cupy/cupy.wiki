@@ -1,4 +1,4 @@
-* [Environment Coverage](https://github.com/cupy/cupy/blob/master/.pfnci/coverage.md)
+* [Environment Coverage](https://github.com/cupy/cupy/blob/master/.pfnci/coverage.rst)
 
 ## CUDA
 
@@ -20,13 +20,22 @@ Unit Tests:
 * [cupy.linux.cuda114.multi](https://ci.preferred.jp/cupy.linux.cuda114.multi/) [➕](https://ci.preferred.jp/p/create_job?project_id=204) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=204)
 * [cupy.linux.cuda115](https://ci.preferred.jp/cupy.linux.cuda115/) [➕](https://ci.preferred.jp/p/create_job?project_id=197) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=197)
 * [cupy.linux.cuda115.multi](https://ci.preferred.jp/cupy.linux.cuda115.multi/) [➕](https://ci.preferred.jp/p/create_job?project_id=198) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=198)
+* [cupy.linux.cuda116](https://ci.preferred.jp/cupy.linux.cuda116/) [➕](https://ci.preferred.jp/p/create_job?project_id=210) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=210)
+* [cupy.linux.cuda116.multi](https://ci.preferred.jp/cupy.linux.cuda116.multi/) [➕](https://ci.preferred.jp/p/create_job?project_id=211) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=211)
 
 Misc:
 
 * [cupy.linux.cuda-example](https://ci.preferred.jp/cupy.linux.cuda-example/) [➕](https://ci.preferred.jp/p/create_job?project_id=192) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=192)
 * [cupy.linux.cuda-rapids](https://ci.preferred.jp/cupy.linux.cuda-rapids/) [➕](https://ci.preferred.jp/p/create_job?project_id=185) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=185)
+* [cupy.linux.cuda11x-cuda-python](https://ci.preferred.jp/cupy.linux.cuda11x-cuda-python/) [➕](https://ci.preferred.jp/p/create_job?project_id=177) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=177)
+
 * [cupy.linux.array-api](https://ci.preferred.jp/cupy.linux.array-api/) [➕](https://ci.preferred.jp/p/create_job?project_id=184) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=184)
+
 * [cupy.linux.cuda-head](https://ci.preferred.jp/cupy.linux.cuda-head/) [➕](https://ci.preferred.jp/p/create_job?project_id=193) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=193)
+* [cupy.linux.cuda-head-stable](https://ci.preferred.jp/cupy.linux.cuda-head-stable/) [➕](https://ci.preferred.jp/p/create_job?project_id=213) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=213)
+
+* [cupy.linux.cuda-slow](https://ci.preferred.jp/cupy.linux.cuda-slow/) [➕](https://ci.preferred.jp/p/create_job?project_id=208) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=208)
+* [cupy.linux.cuda-slow-stable](https://ci.preferred.jp/cupy.linux.cuda-slow-stable/) [➕](https://ci.preferred.jp/p/create_job?project_id=209) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=209)
 
 ### Windows
 
@@ -39,7 +48,6 @@ Unit Tests:
 * [cupy.win.cuda113](https://ci.preferred.jp/cupy.win.cuda113/) [➕](https://ci.preferred.jp/p/create_job?project_id=189) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=189) (not active yet)
 * [cupy.win.cuda114](https://ci.preferred.jp/cupy.win.cuda114/) [➕](https://ci.preferred.jp/p/create_job?project_id=190) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=190) (not active yet)
 * [cupy.win.cuda115](https://ci.preferred.jp/cupy.win.cuda115/) [➕](https://ci.preferred.jp/p/create_job?project_id=206) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=206) (not active yet)
-
 
 ## ROCm
 
