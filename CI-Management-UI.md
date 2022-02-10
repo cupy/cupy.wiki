@@ -48,6 +48,8 @@ Unit Tests:
 
 ## ROCm
 
+Note: currently access is restricted.
+
 * [master](https://jenkins.preferred.jp/job/chainer/job/cupy_master/)
 * [stable](https://jenkins.preferred.jp/job/chainer/job/cupy_master/)
 * [pull-request](https://jenkins.preferred.jp/job/chainer/job/cupy_pr/)
