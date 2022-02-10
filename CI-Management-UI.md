@@ -28,12 +28,9 @@ Misc:
 * [cupy.linux.cuda-example](https://ci.preferred.jp/cupy.linux.cuda-example/) [➕](https://ci.preferred.jp/p/create_job?project_id=192) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=192)
 * [cupy.linux.cuda-rapids](https://ci.preferred.jp/cupy.linux.cuda-rapids/) [➕](https://ci.preferred.jp/p/create_job?project_id=185) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=185)
 * [cupy.linux.cuda11x-cuda-python](https://ci.preferred.jp/cupy.linux.cuda11x-cuda-python/) [➕](https://ci.preferred.jp/p/create_job?project_id=177) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=177)
-
 * [cupy.linux.array-api](https://ci.preferred.jp/cupy.linux.array-api/) [➕](https://ci.preferred.jp/p/create_job?project_id=184) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=184)
-
 * [cupy.linux.cuda-head](https://ci.preferred.jp/cupy.linux.cuda-head/) [➕](https://ci.preferred.jp/p/create_job?project_id=193) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=193)
 * [cupy.linux.cuda-head-stable](https://ci.preferred.jp/cupy.linux.cuda-head-stable/) [➕](https://ci.preferred.jp/p/create_job?project_id=213) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=213)
-
 * [cupy.linux.cuda-slow](https://ci.preferred.jp/cupy.linux.cuda-slow/) [➕](https://ci.preferred.jp/p/create_job?project_id=208) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=208)
 * [cupy.linux.cuda-slow-stable](https://ci.preferred.jp/cupy.linux.cuda-slow-stable/) [➕](https://ci.preferred.jp/p/create_job?project_id=209) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=209)
 
