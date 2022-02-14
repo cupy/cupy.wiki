@@ -1,7 +1,12 @@
 # Google Summer of Code 2022: Project Ideas for CuPy
 
 Thank you for your interest in applying for Google Summer of Code with CuPy!
-We recommend joining and discussing with mentors on the CuPy Gitter chat ([gsoc22](https://gitter.im/cupy/gsoc22) room) before submitting your proposal.
+
+#### Getting Started
+
+If you are new to CuPy and would like to become familiar with the codebase, take a look at the list of [good-first-issues](https://github.com/cupy/cupy/issues?q=is%3Aopen+is%3Aissue+label%3A%22contribution+welcome%22) or [NumPy API tracker issue](https://github.com/cupy/cupy/issues/6078) and try resolving or implementing one of them.
+
+We also recommend joining and discussing with mentors on the CuPy Gitter chat ([gsoc22](https://gitter.im/cupy/gsoc22) room) before submitting your proposal.
 
 #### Notes
 
@@ -36,7 +41,7 @@ Requirements:
 Look at the NumPy/SciPy functions that are not yet implemented in CuPy, and prioritize that list by which functions you think will be most helpful and used.
 
 * [Comparison Table](https://docs.cupy.dev/en/stable/reference/comparison.html)
-* [Issues with Contribution-Welcome label](https://github.com/cupy/cupy/issues?q=is%3Aopen+is%3Aissue+label%3A%22contribution+welcome%22)
+* [Issues with contribution-welcome label](https://github.com/cupy/cupy/issues?q=is%3Aopen+is%3Aissue+label%3A%22contribution+welcome%22)
 * Tracker issues for APIs to be implemented
     * NumPy APIs: https://github.com/cupy/cupy/issues/6078
     * SciPy APIs: https://github.com/cupy/cupy/issues/6324
