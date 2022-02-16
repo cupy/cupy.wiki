@@ -4,7 +4,7 @@ Thank you for your interest in applying for Google Summer of Code with CuPy!
 
 #### Getting Started
 
-If you are new to CuPy and would like to become familiar with the codebase, take a look at the list of [good-first-issues](https://github.com/cupy/cupy/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22) or [NumPy API tracker issue](https://github.com/cupy/cupy/issues/6078) and try resolving or implementing one of them.
+If you are new to CuPy and would like to become familiar with the codebase, take a look at the list of [good-first-issues](https://github.com/cupy/cupy/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22) or [NumPy-compatible API tracker issue](https://github.com/cupy/cupy/issues/6078) and try resolving or implementing one of them.
 
 We also recommend joining and discussing with mentors on the CuPy Gitter chat ([gsoc22](https://gitter.im/cupy/gsoc22) room) before submitting your proposal.
 
