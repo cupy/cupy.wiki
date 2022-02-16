@@ -53,7 +53,7 @@ We expect you to implement the routines in a way that they take advantage of the
 
 #### Why this is cool
 
-Contributing to CuPy will help everyone in the Python/CUDA ecosystem as CuPy is becoming one of the important building blocks for major projects like [NVIDIA RAPIDS], [spaCy], and [more](https://github.com/cupy/cupy/wiki/Projects-using-CuPy). You will also get in-depth knowledge of NumPy/SciPy functionality and specifications.
+Contributing to CuPy will help everyone in the Python/CUDA ecosystem as CuPy is becoming one of the important building blocks for major projects like [NVIDIA RAPIDS](https://rapids.ai/), [spaCy](https://spacy.io/), and [more](https://github.com/cupy/cupy/wiki/Projects-using-CuPy). You will also get in-depth knowledge of NumPy/SciPy functionality and specifications.
 
 ### (2) Automatic generation of type annotation for CuPy APIs
 
