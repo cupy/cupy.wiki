@@ -14,6 +14,10 @@
 
 ### Google Summer of Code (GSoC)
 
+#### 2022
+
+- [Project ideas](https://github.com/cupy/cupy/wiki/GSoC-2022-Project-Ideas)
+
 #### 2021
 
 - [Project ideas](https://github.com/cupy/cupy/wiki/GSoC-2021-Project-Ideas)
