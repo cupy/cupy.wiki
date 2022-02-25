@@ -44,7 +44,7 @@ Look at the NumPy/SciPy functions that are not yet implemented in CuPy, and prio
 
 * Python 3
 * Experience in NumPy/SciPy API
-* Understanding of the CUDA semantics (e.g., use of CUDA Toolkit APIs, host/device synchronization)
+* Understanding of the CUDA semantics (e.g., use of CUDA Toolkit APIs, parallel programming on GPU, host/device synchronization)
 
 #### Mentors
 
