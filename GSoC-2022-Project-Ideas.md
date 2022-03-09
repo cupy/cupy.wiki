@@ -2,6 +2,8 @@
 
 Thank you for your interest in applying for Google Summer of Code with CuPy!
 
+CuPy is a NumPy/SciPy-compatible array library for GPU-accelerated computing with Python. CuPy acts as a drop-in replacement to run existing NumPy/SciPy code on NVIDIA CUDA or AMD ROCm platforms. See the [Overview](https://docs.cupy.dev/en/latest/overview.html) for more details about CuPy.
+
 Contributing to CuPy will help everyone in the Python/CUDA ecosystem as CuPy is becoming one of the key building blocks for major projects like [NVIDIA RAPIDS](https://rapids.ai/), [spaCy](https://spacy.io/), and 
 [more](https://github.com/cupy/cupy/wiki/Projects-using-CuPy). You will also get in-depth knowledge of NumPy/SciPy functionality and specifications.
 
