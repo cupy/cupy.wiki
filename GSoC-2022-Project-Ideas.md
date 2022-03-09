@@ -98,3 +98,49 @@ Medium (175 hours)
 #### Difficulty
 
 Medium
+
+### Project #3: Enhance CuPy JIT interface
+
+#### Description
+
+[CuPy JIT](https://medium.com/cupy-team/cupy-v9-is-here-27e9cbfbf7e5) ([JIT kernel definition](https://docs.cupy.dev/en/latest/user_guide/kernel.html#jit-kernel-definition)), added in v9, is a feature to automatically generate CUDA kernels from Python functions. Our team plans to enhance this feature to allow processing more advanced code (e.g., lambda functions). Contributors should choose some tasks from the list of tasks below and include them in their proposals.
+
+* Starter Tasks
+  - Support `math` Python built-in module
+  - Add usage examples of CuPy JIT
+  - Support Python function inputs in `ReductionKernel`
+
+* Challenging Tasks
+  - Support type hints (specifying C types in Python)
+  - Support recursive function call in target functions
+  - Support lambda function in target functions
+  - Support `*args`, `*kwargs`, default arguments and keyword-only arguments
+  - Enhance `cupy.apply_along_axis` to accept JIT kernels, similar to `cupy.vectorize`.
+
+Refer to https://github.com/cupy/cupy/issues/4290 for the details.
+
+##### First Step
+
+Please write a concrete example that shows what Python functions should be input and what CUDA kernel should be output, and a summary of the implementation to support the features.
+
+#### Expected Outcomes
+
+* **Extension of CuPy JIT** Support for the above features.
+* **Documentation and tests.** A brief description of the enhancements, and unit tests.
+
+#### Skills Required
+
+* Python 3
+* Understanding of the CUDA semantics
+
+#### Mentors
+
+@asi1024
+
+#### Expected Size of Project
+
+Medium (175 hours)
+
+#### Difficulty
+
+Medium to Hard
