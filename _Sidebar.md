@@ -4,10 +4,13 @@
 * [Compatibility Matrix](https://docs.cupy.dev/en/latest/upgrade.html#compatibility-matrix)
 * [Projects using CuPy](Projects-using-CuPy)
 
+### Contributors
+
+* [Development Policies](Development-policies)
+
 ### Maintainers
 
 * [Project Governance](Project-Governance)
-* [Development Policies](Development-policies)
 * [Actions Needed for Dependency Update](Actions-Needed-for-Dependency-Update)
 * [Debug Tips for CuPy Developers](Debug-Tips-for-CuPy-Developers)
 * [CI Management UI](CI-Management-UI)
