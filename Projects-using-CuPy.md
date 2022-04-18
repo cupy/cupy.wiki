@@ -30,4 +30,6 @@
 
 - **[ffcv](https://github.com/libffcv/ffcv)**: Fast Forward Computer Vision - A drop-in data loading system that dramatically increases data throughput in model training
 
+- **[SigPy](https://github.com/mikgroup/sigpy/)**: Python package for signal processing, with emphasis on iterative methods
+
 See [repositories tagged with cupy](https://github.com/search?o=desc&q=cupy&s=stars&type=Repositories) and [Dependents](https://github.com/cupy/cupy/network/dependents) to explore more projects using CuPy.
