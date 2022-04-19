@@ -1,4 +1,4 @@
-## Projects using/suppporting CuPy
+## Projects using/supporting CuPy
 
 ### Deep Learning
 
