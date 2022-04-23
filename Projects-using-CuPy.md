@@ -40,6 +40,12 @@
 
 - **[Ray](https://github.com/ray-project/ray/)**: An open source framework that provides a simple, universal API for building distributed applications
 
+### Quantum Computing
+
+- **[NVIDIA cuQuantum](https://github.com/NVIDIA/cuQuantum)**: SDK of optimized libraries and tools for accelerating quantum computing workflows
+
+- **[qibo](https://github.com/qiboteam/qibo)**: A framework for quantum computing with hardware acceleration
+
 ### Visualization
 
 - **[vaex](https://github.com/vaexio/vaex)**: High Performance Data Visualization
