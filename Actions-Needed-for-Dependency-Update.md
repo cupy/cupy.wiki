@@ -25,12 +25,17 @@ These templates are used as a TODO list for the dependency upgrade issue.
 - Wheel Package Detection
   - [ ] Add the package to the [duplicate detection](https://github.com/cupy/cupy/blob/master/cupy/_environment.py).
   - [ ] Backport.
+- Universal Wheel Package (`cupy-wheel`)
+  - [ ] Update the list of packages in [universal_pkg](https://github.com/cupy/cupy/blob/master/install/universal_pkg/setup.py)
+  - [ ] Backport.
 - Documentation
   - [ ] Add new wheel package to the [Installation Guide](https://docs.cupy.dev/en/latest/install.html) and `README.md`. Update requirements in the installation guide.
   - [ ] Backport.
   - [ ] Add new wheel package to the [website](https://cupy.dev).
 - [ ] Implement or create an issue to support new features, if applicable.
 ```
+
+When dropping support for the CUDA version, in addition to the task list above, update `minimum_cuda_version` in `install/cupy_builder/install_build.py`.
 
 # ROCm
 
