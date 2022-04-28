@@ -27,8 +27,16 @@
 - **[pomegranate](https://github.com/jmschrei/pomegranate)**: Fast, flexible and easy to use probabilistic modelling in Python
 
 - **[NVIDIA RAPIDS](https://github.com/rapidsai/)**: Open GPU Data Science
+  - **[cuDF](https://github.com/rapidsai/cudf)**: GPU DataFrame library for loading, joining, aggregating, filtering, and otherwise manipulating data
+  - **[cuML](https://github.com/rapidsai/cuml)**: Suite of libraries that implement machine learning algorithms and mathematical primitives functions
+  - **[cuSignal](https://github.com/rapidsai/cusignal)**: GPU-accelerated signal processing library
+  - **[cuCIM](https://github.com/rapidsai/cudf)**: Toolkit providing GPU-accelerated I/O, computer vision & image processing primitives for N-Dimensional images with a focus on biomedical imaging
+  - **[cuxfilter](https://github.com/rapidsai/cudf)**: Framework to connect web visualizations to GPU accelerated crossfiltering
+  - **[kvikio](https://github.com/rapidsai/kvikio)**: C++ and Python bindings to cuFile
 
 - **[NVTabular](https://github.com/NVIDIA/NVTabular)**: Feature engineering and preprocessing library for tabular data
+
+- **[XGBoost](https://github.com/dmlc/xgboost)**: Scalable, Portable and Distributed Gradient Boosting Library
 
 - **[einops](https://github.com/arogozhnikov/einops)**: Flexible and powerful tensor operations for readable and reliable code
 
@@ -38,13 +46,19 @@
 
 ### High-Performance Computing
 
+- **[Dask](https://github.com/dask/dask)**: Scalable analytics in Python
+
 - **[Ray](https://github.com/ray-project/ray/)**: An open source framework that provides a simple, universal API for building distributed applications
 
 ### Quantum Computing
 
 - **[NVIDIA cuQuantum](https://github.com/NVIDIA/cuQuantum)**: SDK of optimized libraries and tools for accelerating quantum computing workflows
 
+- **[Optimized Einsum (opt_einsum)](https://github.com/dgasmith/opt_einsum)**: A tensor contraction order optimizer
+
 - **[qibo](https://github.com/qiboteam/qibo)**: A framework for quantum computing with hardware acceleration
+
+- **[quimb](https://github.com/jcmgray/quimb)**: Library for quantum information and many-body calculations
 
 ### Visualization
 
