@@ -56,7 +56,7 @@
 
 - **[Optimized Einsum (opt_einsum)](https://github.com/dgasmith/opt_einsum)**: A tensor contraction order optimizer
 
-- **[QuTIP](https://github.com/qutip/qutip-cupy)**: CuPy backend plug-in for QuTiP (Quantum Toolbox in Python)
+- **[qutip-cupy](https://github.com/qutip/qutip-cupy)**: CuPy backend plug-in for QuTiP (Quantum Toolbox in Python)
 
 - **[qibo](https://github.com/qiboteam/qibo)**: A framework for quantum computing with hardware acceleration
 
