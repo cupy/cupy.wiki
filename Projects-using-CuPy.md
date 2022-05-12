@@ -44,6 +44,10 @@
 
 - **[SigPy](https://github.com/mikgroup/sigpy/)**: Python package for signal processing, with emphasis on iterative methods
 
+- **[xarray](https://github.com/pydata/xarray)**: N-D labeled arrays and datasets
+
+- **[xarray-spatial](https://github.com/makepath/xarray-spatial)**: Raster-based Spatial Analytics for Python
+
 ### High-Performance Computing
 
 - **[Dask](https://github.com/dask/dask)**: Scalable analytics in Python
