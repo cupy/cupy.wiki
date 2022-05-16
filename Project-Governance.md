@@ -16,12 +16,12 @@
 
 **Committer** and **Reviewer** roles will be designated to active community participants by the consent of all members of the Core Team.
 
-The term "the developer team" refers to a group of members with Admin, Committer, and Reviewer roles.
+The term "the Developer Team" refers to a group of members with Admin, Committer, and Reviewer roles.
 
 All members of the Developer Team are required to:
 
 * [Turn on two-factor authentication for your GitHub account](https://help.github.com/en/github/authenticating-to-github/securing-your-account-with-two-factor-authentication-2fa).
-* Report to the CuPy project administrators when your GitHub account has been breached.
+* Report to one of the **Admin** members when your GitHub account has been breached.
 
 ## Pull Request CI Guide
 
