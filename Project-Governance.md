@@ -1,12 +1,13 @@
 ## Roles in the Project
 
-|Role|Org. Membership Type|Org. Team|Privileges|
+|Role|[Organization Membership](https://github.com/orgs/cupy/people)|Organization Teams|Repository Privileges|
 |----|---------------|----|----------|
-|Admin ("The Core Team")|Owner|@cupy/maintainers, @cupy/code-owners|Admin, Push, CI Trigger|
-|Committer|Member|@cupy/external-committers, @cupy/code-owners|Push, CI Trigger|
+|Admin|Owner|@cupy/maintainers, [@cupy/code-owners](https://github.com/orgs/cupy/teams/code-owners)|Admin, Push, CI Trigger|
+|Committer|Member|@cupy/external-committers, [@cupy/code-owners](https://github.com/orgs/cupy/teams/code-owners)|Push, CI Trigger|
 |Reviewer|Member|-|CI Trigger|
+|Contributor|-|-|-|
 
-The Core Team is responsible for all decisions made in the CuPy project. Current members are as follows:
+**Admin**, also known as the Core Team, is responsible for all decisions made in the CuPy project. Current members are as follows:
 
 * @kmaehashi
 * @asi1024
