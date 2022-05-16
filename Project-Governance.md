@@ -1,17 +1,23 @@
+## Roles in the Project
+
 |Role|Org. Membership Type|Org. Team|Privileges|
 |----|---------------|----|----------|
 |Admin ("The Core Team")|Owner|@cupy/maintainers, @cupy/code-owners|Admin, Push, CI Trigger|
-|Comitter|Member|@cupy/external-committers, @cupy/code-owners|Push, CI Trigger|
+|Committer|Member|@cupy/external-committers, @cupy/code-owners|Push, CI Trigger|
 |Reviewer|Member|-|CI Trigger|
 
-The role will be designated by consent of all members of the Core Team. Current members of the core team is as follows:
+The Core Team is responsible for all decisions made in the CuPy project. Current members are as follows:
 
-* @maehashi
+* @kmaehashi
 * @asi1024
 * @toslunar
 * @emcastillo
 
-All members of CuPy organization are required to:
+**Committer** and **Reviewer** roles will be designated to active community participants by the consent of all members of the Core Team.
+
+The term "the developer team" refers to a group of members with Admin, Committer, and Reviewer roles.
+
+All members of the Developer Team are required to:
 
 * [Turn on two-factor authentication for your GitHub account](https://help.github.com/en/github/authenticating-to-github/securing-your-account-with-two-factor-authentication-2fa).
 * Report to the CuPy project administrators when your GitHub account has been breached.
