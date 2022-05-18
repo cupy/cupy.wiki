@@ -18,7 +18,7 @@
 
 The term "the Development Team" refers to a group of members with Admin, Committer, and Reviewer roles.
 
-All members of the Developer Team are required to:
+All members of the Development Team are required to:
 
 * [Turn on two-factor authentication for your GitHub account](https://help.github.com/en/github/authenticating-to-github/securing-your-account-with-two-factor-authentication-2fa).
 * Report to one of the **Admin** members when your GitHub account has been breached.
