@@ -72,6 +72,8 @@
 
 - **[PyQtGraph](https://github.com/pyqtgraph/pyqtgraph)**: A pure-Python graphics library for PyQt5/PyQt6/PySide2/PySide6
 
+- **[napari-cupy-image-processing](https://github.com/haesleinhuepf/napari-cupy-image-processing)**: napari Plug-in for GPU-accelerated image processing
+
 ### Applications
 
 - **[turboSETI](https://github.com/UCBerkeleySETI/turbo_seti)**: Python based SETI search algorithm
