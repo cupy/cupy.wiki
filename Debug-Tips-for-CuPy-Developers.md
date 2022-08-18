@@ -69,3 +69,7 @@ Use the example payload:
     }
 }
 ```
+
+```console
+$ .github/workflows/flexci_dispatcher.py --event issue_comment --webhook payload.json --projects .pfnci/config.tags.json
+```
