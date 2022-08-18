@@ -62,14 +62,16 @@ Use the example payload:
         "author_association": "MEMBER"
     },
     "repository": {
-        "full_name": "cupy/cupy"
+        "full_name": "your_gh_account/cupy"
     },
     "issue": {
-        "number": 6228
+        "number": 1
     }
 }
 ```
 
 ```console
+$ export GITHUB_TOKEN=<your PAT>
+$ export FLEXCI_WEBHOOK_SECRET=XXX
 $ .github/workflows/flexci_dispatcher.py --event issue_comment --webhook payload.json --projects .pfnci/config.tags.json
 ```
