@@ -48,6 +48,8 @@
 
 - **[xarray-spatial](https://github.com/makepath/xarray-spatial)**: Raster-based Spatial Analytics for Python
 
+- **[scikit-learn](https://github.com/scikit-learn/scikit-learn)**: Machine learning library built on top of SciPy (note: currently, CuPy support is available in specific algorithms only)
+
 ### High-Performance Computing
 
 - **[Dask](https://github.com/dask/dask)**: Scalable analytics in Python
