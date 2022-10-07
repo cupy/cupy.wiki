@@ -8,14 +8,14 @@ These templates are used as a TODO list for the dependency upgrade issue.
 - [ ] Read [CUDA Release Notes](https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/index.html).
 - [ ] Update CUDA driver in FlexCI images (Linux/Windows) (ask @kmaehashi).
 - [ ] Fix code and CI to support the new vesrion.
-  - **FlexCI**: Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml`
+  - **FlexCI**: Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml`.
   - **Compute Capability Support**: Check [NVRTC Reference (--gpu-architecture option)](https://docs.nvidia.com/cuda/nvrtc/index.html#group__options) and [NVCC Reference (--generate-code)](https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html#options-for-steering-gpu-code-generation-generate-code), and if needed, change the maximum value of supported compute capability defined in [cupy/cuda/compiler.py](https://github.com/cupy/cupy/blob/master/cupy/cuda/compiler.py) (`_nvrtc_max_compute_capability`) and `_cc_major_map` in `cupy/fft/_callback.pyx`. Also update the list of architectures in [_compiler.py](https://github.com/cupy/cupy/blob/master/install/cupy_builder/_compiler.py) (`arch_list`).
   - **FP16 Headers**: Copy FP16 header files to `cupy/_core/include/cupy/_cuda/`, then update `cupy/_core/core.pyx` to use it.
   - **Library Installer**: Update `cupyx/tools/install_library.py`.
   - **Wheel Package Detection**: Add the package to the [duplicate detection](https://github.com/cupy/cupy/blob/master/cupy/_environment.py).
   - **Universal Wheel Package (`cupy-wheel`)**: Update the list of packages and detection logic in [universal_pkg](https://github.com/cupy/cupy/blob/master/install/universal_pkg/setup.py)
 - [ ] Backport the above PR.
-- [ ] Fix cupy-release-tools to support the new version.
+- [ ] Fix `cupy-release-tools` to support the new version.
 - [ ] Backport the above PR.
 - [ ] Fix documentation.
   - Add new wheel package to the [Installation Guide](https://docs.cupy.dev/en/latest/install.html) and `README.md`.
@@ -34,20 +34,19 @@ When dropping support for the CUDA version, in addition to the task list above, 
 
 - [ ] Read [ROCm Release Notes](https://rocmdocs.amd.com/en/latest/Current_Release_Notes/Current-Release-Notes.html).
 - [ ] Update AMD driver in Jenkins test infrastructure (ask @kmaehashi).
-- FlexCI
-  - [ ] Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml`
-  - [ ] Backport.
-- Wheel Distribution
-  - [ ] Update cupy-release-tools.
-  - [ ] Backport.
-  - [ ] Update Jenkins job configuration for ROCm wheel build (`other_cupy_release_builder`) (ask @kmaehashi)
-- Wheel Package Detection
-  - [ ] Add the package to the [duplicate detection](https://github.com/cupy/cupy/blob/master/cupy/_environment.py).
-  - [ ] Backport.
-- Documentation
-  - [ ] Add new wheel package to the [Installation Guide](https://docs.cupy.dev/en/latest/install.html) and `README.md`. Update requirements in the installation guide.
-  - [ ] Backport.
-  - [ ] Add new wheel package to the [website](https://cupy.dev).
+- [ ] Fix code and CI to support the new vesrion.
+  - **FlexCI**: Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml`.
+  - **Wheel Package Detection**: Add the package to the [duplicate detection](https://github.com/cupy/cupy/blob/master/cupy/_environment.py).
+  - **Universal Wheel Package (`cupy-wheel`)**: Update the list of packages and detection logic in [universal_pkg](https://github.com/cupy/cupy/blob/master/install/universal_pkg/setup.py).
+- [ ] Backport the above PR.
+- [ ] Update Jenkins job configuration for ROCm wheel build (`other_cupy_release_builder`) (ask @kmaehashi)
+- [ ] Fix `cupy-release-tools` to support the new version.
+- [ ] Backport the above PR.
+- [ ] Fix documentation.
+  - Add new wheel package to the [Installation Guide](https://docs.cupy.dev/en/latest/install.html) and `README.md`.
+  - Update requirements in the installation guide.
+- [ ] Backport the above PR.
+- [ ] Add new wheel package to the [website](https://cupy.dev).
 - [ ] Implement or create an issue to support new features, if applicable.
 ```
 
@@ -57,15 +56,13 @@ When dropping support for the CUDA version, in addition to the task list above, 
 ## [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
 
 - [ ] Read Release Notes ([cuTENSOR](https://docs.nvidia.com/cuda/cutensor/index.html#changelog) / [cuSPARSELt](https://docs.nvidia.com/cuda/cusparselt/release_notes.html) / [cuDNN](https://docs.nvidia.com/deeplearning/cudnn/release-notes/index.html) / [NCCL](https://docs.nvidia.com/deeplearning/sdk/nccl-release-notes/index.html)).
-- FlexCI
-  - [ ] Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml`
-  - [ ] Backport.
-- Library Installer
-  - [ ] Update `cupyx/tools/install_library.py`.
-  - [ ] Backport.
-- Documentation
-  - [ ] Update Requirements section in the [Installation Guide](https://docs.cupy.dev/en/latest/install.html)
-  - [ ] Backport.
+- [ ] Fix code and CI to support the new vesrion.
+  - **FlexCI**: Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml`.
+  - **Library Installer**: Update `cupyx/tools/install_library.py`.
+- [ ] Backport the above PR.
+- [ ] Fix documentation.
+  - Update Requirements section in the [Installation Guide](https://docs.cupy.dev/en/latest/install.html)
+- [ ] Backport the above PR.
 - [ ] Implement new features using the version, if any.
 ```
 
@@ -76,19 +73,16 @@ When dropping support for the CUDA version, in addition to the task list above, 
 
 - [ ] Read Release Notes
 - [ ] Ask fastrlock to release wheels (e.g., https://github.com/scoder/fastrlock/issues/11)
-- FlexCI
-  - [ ] Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml` (note: Some Python libraries may not be supported with the newer versions of Python. In that case you should also limit the library version.)
-  - [ ] Backport.
-- Wheel Distribution
-  - [ ] Update cupy-release-tools.
-  - [ ] Backport.
-  - [ ] Update Jenkins job configuration for ROCm wheel build (`other_cupy_release_builder`) (ask @kmaehashi)
-- Documentation
-  - [ ] Update Requirements section in the [Installation Guide](https://docs.cupy.dev/en/latest/install.html)
-  - [ ] Backport.
-- Package Metadata
-  - [ ] Update package classifier and `python_requires` tag (if needed) in `setup.py`.
-  - [ ] Backport.
+- [ ] Fix code and CI to support the new vesrion.
+  - **FlexCI**: Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml` (note: Some Python libraries may not be supported with the newer versions of Python. In that case you should also limit the library version.)
+  - **Package Metadata**: Update package classifier and `python_requires` tag (if needed) in `setup.py`.
+- [ ] Backport the above PR.
+- [ ] Fix `cupy-release-tools` to support the new version.
+- [ ] Backport the above PR.
+- [ ] Update Jenkins job configuration for ROCm wheel build (`other_cupy_release_builder`) (ask @kmaehashi)
+- [ ] Fix documentation.
+  - Update Requirements section in the [Installation Guide](https://docs.cupy.dev/en/latest/install.html)
+- [ ] Backport the above PR.
 ```
 
 # Cython
@@ -97,18 +91,15 @@ When dropping support for the CUDA version, in addition to the task list above, 
 ## [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
 
 - [ ] Read [ChangeLog](http://docs.cython.org/en/latest/src/changes.html).
-- FlexCI
-  - [ ] Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml` if needed.
-  - [ ] Backport.
-- Wheel Distribution
-  - [ ] Update cupy-release-tools.
-  - [ ] Backport.
-- Documentation
-  - [ ] Update Requirements section in the [Installation Guide](https://docs.cupy.dev/en/latest/install.html)
-  - [ ] Backport.
-- Package Metadata
-  - [ ] Only when needed: change the minimum Cython version in `setup.py`.
-  - [ ] Backport.
+- [ ] Fix code and CI to support the new vesrion.
+  - **FlexCI**: Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml`.
+  - **Package Metadata**: Only when needed: change the minimum Cython version in `setup.py`.
+- [ ] Backport the above PR.
+- [ ] Fix `cupy-release-tools` to support the new version.
+- [ ] Backport the above PR.
+- [ ] Fix documentation.
+  - Update Requirements section in the [Installation Guide](https://docs.cupy.dev/en/latest/install.html)
+- [ ] Backport the above PR.
 ```
 
 # Other Python Libraries (NumPy, SciPy, ...)
@@ -117,14 +108,13 @@ When dropping support for the CUDA version, in addition to the task list above, 
 ## [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
 
 - [ ] Read Release Notes.
-- FlexCI
-  - [ ] Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml` if needed.
-  - [ ] Backport.
-- Update Requirements (for NumPy/SciPy)
-  - [ ] Bump the pinned minimum/maximum version in `setup.py` (see #4773.)
-  - [ ] Backport.
-- Documentation
-  - [ ] Update Requirements section in the [Installation Guide](https://docs.cupy.dev/en/latest/install.html) (note: the baseline version must be updated only in the development branch). Also update `docs/requirements.txt` to use the latest versions.
-  - [ ] Backport.
+- [ ] Fix code and CI to support the new vesrion.
+  - **FlexCI**: Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml`.
+  - **Update Requirements**: For NumPy/SciPy, bump the pinned minimum/maximum version in `setup.py` (see #4773.)
+- [ ] Backport the above PR.
+- [ ] Fix documentation.
+  - Update Requirements section in the [Installation Guide](https://docs.cupy.dev/en/latest/install.html) (note: the baseline version must be updated only in the development branch).
+  - Update `docs/requirements.txt` to use the latest versions.
+- [ ] Backport the above PR.
 - [ ] Apply fixes needed to follow the specification changes.
 ```
