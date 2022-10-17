@@ -32,7 +32,7 @@ When dropping support for the CUDA version, in addition to the task list above, 
 ```
 ## [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
 
-- [ ] Read [ROCm Release Notes](https://rocmdocs.amd.com/en/latest/Current_Release_Notes/Current-Release-Notes.html).
+- [ ] Read [ROCm Release Notes](https://docs.amd.com/).
 - [ ] Update AMD driver in Jenkins test infrastructure (ask @kmaehashi).
 - [ ] Fix code and CI to support the new vesrion.
   - **FlexCI**: Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml`.
