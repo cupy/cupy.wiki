@@ -28,7 +28,7 @@ All members of the Development Team are required to:
 The following continuous integration (CI) systems are integrated to pull requests.
 
 * Tests automatically triggered for every push
-  * **GitHub Actions**: tests coding style compliance, ROCm (build only), etc.
+  * **GitHub Actions**: tests coding style compliance, build, docs build, etc.
   * **ReadTheDocs**: tests that the docs can be rendered correctly.
 * Tests manually triggered via test phrases in pull-requests.
   * **FlexCI** (a.k.a. "pfnCI", `pfn-public-ci/*`): runs unit tests with CUDA
