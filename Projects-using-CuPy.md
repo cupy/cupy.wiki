@@ -50,6 +50,8 @@
 
 - **[scikit-learn](https://github.com/scikit-learn/scikit-learn)**: Machine learning library built on top of SciPy (note: currently, CuPy support is available in specific algorithms only)
 
+- **[TensorLy](https://github.com/tensorly/tensorly)**: Tensor Learning in Python
+
 ### High-Performance Computing
 
 - **[Dask](https://github.com/dask/dask)**: Scalable analytics in Python
