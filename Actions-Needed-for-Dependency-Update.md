@@ -6,7 +6,7 @@ These templates are used as a TODO list for the dependency upgrade issue.
 ## [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
 
 - [ ] Read [CUDA Release Notes](https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/index.html).
-- [ ] Update CUDA driver in FlexCI images (Linux/Windows) (ask @kmaehashi).
+- [ ] Update CUDA driver in FlexCI Windows image (ask @kmaehashi).
 - [ ] Fix code and CI to support the new vesrion.
   - **FlexCI**: Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml`.
   - **Compute Capability Support**: Check [NVRTC Reference (--gpu-architecture option)](https://docs.nvidia.com/cuda/nvrtc/index.html#group__options) and [NVCC Reference (--generate-code)](https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html#options-for-steering-gpu-code-generation-generate-code), and if needed, change the maximum value of supported compute capability defined in [cupy/cuda/compiler.py](https://github.com/cupy/cupy/blob/master/cupy/cuda/compiler.py) (`nvrtc_max_compute_capability`) and `_cc_major_map` in `cupy/fft/_callback.pyx`. Also update the list of architectures in [_compiler.py](https://github.com/cupy/cupy/blob/master/install/cupy_builder/_compiler.py) (`arch_list`).
