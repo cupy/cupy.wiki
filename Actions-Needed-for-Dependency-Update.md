@@ -112,6 +112,8 @@ When dropping support for the CUDA version, in addition to the task list above, 
   - **FlexCI**: Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml`.
   - **Update Requirements**: For NumPy/SciPy, bump the pinned minimum/maximum version in `setup.py` (see #4773.)
 - [ ] Backport the above PR.
+- [ ] For NumPy update, reflect the changes in `numpy.array_api` to `cupy.array_api`.
+- [ ] Backport the above PR.
 - [ ] Fix documentation.
   - Update Requirements section in the [Installation Guide](https://docs.cupy.dev/en/latest/install.html) (note: the baseline version must be updated only in the development branch).
   - Update `docs/requirements.txt` to use the latest versions.
