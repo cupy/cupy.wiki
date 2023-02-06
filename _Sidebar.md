@@ -21,6 +21,8 @@
 #### 2022
 
 - [Project ideas](https://github.com/cupy/cupy/wiki/GSoC-2022-Project-Ideas)
+- Projects
+    - [CuPy coverage of SciPy functions](https://summerofcode.withgoogle.com/archive/2022/projects/fx6AgHkQ) ([Final Report](https://medium.com/cupy-team/gsoc-2022-successfully-ends-dd7fef553d61))
 
 #### 2021
 
