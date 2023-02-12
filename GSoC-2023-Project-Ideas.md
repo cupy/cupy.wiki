@@ -12,9 +12,7 @@ If you are new to CuPy and would like to become familiar with the codebase, take
 
 We also recommend joining to CuPy Gitter chat ([gsoc23](https://gitter.im/cupy/gsoc23) room) and talking with mentors about your ideas.
 
-#### Notes
-
-On the student registration form, please prefix your title with `CuPy:` and choose `N/A` for "NumFOCUS proposal tag".
+When submitting your proposal on the GSoC dashboard, please prefix your title with `CuPy: ` and choose `N/A` for "NumFOCUS proposal tag".
 
 ## Projects
 
