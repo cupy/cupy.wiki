@@ -24,6 +24,10 @@ Unit Tests:
 * [cupy.linux.cuda116.multi](https://ci.preferred.jp/cupy.linux.cuda116.multi/) [➕](https://ci.preferred.jp/p/create_job?project_id=211) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=211)
 * [cupy.linux.cuda117](https://ci.preferred.jp/cupy.linux.cuda117/) [➕](https://ci.preferred.jp/p/create_job?project_id=219) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=219)
 * [cupy.linux.cuda117.multi](https://ci.preferred.jp/cupy.linux.cuda117.multi/) [➕](https://ci.preferred.jp/p/create_job?project_id=220) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=220)
+* [cupy.linux.cuda118](https://ci.preferred.jp/cupy.linux.cuda118/) [➕](https://ci.preferred.jp/p/create_job?project_id=224) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=224)
+* [cupy.linux.cuda118.multi](https://ci.preferred.jp/cupy.linux.cuda118.multi/) [➕](https://ci.preferred.jp/p/create_job?project_id=225) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=225)
+* [cupy.linux.cuda120](https://ci.preferred.jp/cupy.linux.cuda120/) [➕](https://ci.preferred.jp/p/create_job?project_id=232) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=232)
+* [cupy.linux.cuda120.multi](https://ci.preferred.jp/cupy.linux.cuda120.multi/) [➕](https://ci.preferred.jp/p/create_job?project_id=233) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=233)
 
 Misc:
 
@@ -49,6 +53,8 @@ Unit Tests:
 * [cupy.win.cuda115](https://ci.preferred.jp/cupy.win.cuda115/) [➕](https://ci.preferred.jp/p/create_job?project_id=206) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=206)
 * [cupy.win.cuda116](https://ci.preferred.jp/cupy.win.cuda116/) [➕](https://ci.preferred.jp/p/create_job?project_id=215) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=215)
 * [cupy.win.cuda117](https://ci.preferred.jp/cupy.win.cuda117/) [➕](https://ci.preferred.jp/p/create_job?project_id=221) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=221)
+* [cupy.win.cuda118](https://ci.preferred.jp/cupy.win.cuda118/) [➕](https://ci.preferred.jp/p/create_job?project_id=226) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=226)
+* [cupy.win.cuda120](https://ci.preferred.jp/cupy.win.cuda120/) [➕](https://ci.preferred.jp/p/create_job?project_id=231) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=231)
 
 ## ROCm
 
