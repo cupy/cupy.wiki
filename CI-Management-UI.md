@@ -1,4 +1,7 @@
+The links on this page might not be publicly accessible.
+
 * [Environment Coverage](https://github.com/cupy/cupy/blob/master/.pfnci/coverage.rst)
+* [Cached Docker Images](https://console.cloud.google.com/artifacts/docker/pfn-artifactregistry/asia-northeast1/tmp-public-ci-dlfw/cupy-ci?project=pfn-artifactregistry)
 
 ## CUDA
 
