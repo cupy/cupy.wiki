@@ -31,6 +31,8 @@ Unit Tests:
 * [cupy.linux.cuda118.multi](https://ci.preferred.jp/cupy.linux.cuda118.multi/) [➕](https://ci.preferred.jp/p/create_job?project_id=225) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=225)
 * [cupy.linux.cuda120](https://ci.preferred.jp/cupy.linux.cuda120/) [➕](https://ci.preferred.jp/p/create_job?project_id=232) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=232)
 * [cupy.linux.cuda120.multi](https://ci.preferred.jp/cupy.linux.cuda120.multi/) [➕](https://ci.preferred.jp/p/create_job?project_id=233) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=233)
+* [cupy.linux.cuda121](https://ci.preferred.jp/cupy.linux.cuda121/) [➕](https://ci.preferred.jp/p/create_job?project_id=238) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=238)
+* [cupy.linux.cuda121.multi](https://ci.preferred.jp/cupy.linux.cuda121.multi/) [➕](https://ci.preferred.jp/p/create_job?project_id=239) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=239)
 
 Misc:
 
@@ -58,6 +60,7 @@ Unit Tests:
 * [cupy.win.cuda117](https://ci.preferred.jp/cupy.win.cuda117/) [➕](https://ci.preferred.jp/p/create_job?project_id=221) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=221)
 * [cupy.win.cuda118](https://ci.preferred.jp/cupy.win.cuda118/) [➕](https://ci.preferred.jp/p/create_job?project_id=226) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=226)
 * [cupy.win.cuda120](https://ci.preferred.jp/cupy.win.cuda120/) [➕](https://ci.preferred.jp/p/create_job?project_id=231) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=231)
+* [cupy.win.cuda121](https://ci.preferred.jp/cupy.win.cuda121/) [➕](https://ci.preferred.jp/p/create_job?project_id=240) [⚙️](https://ci.preferred.jp/p/edit_project?project_id=240)
 
 ## ROCm
 
