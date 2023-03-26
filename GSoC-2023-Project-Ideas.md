@@ -6,13 +6,13 @@ CuPy is a NumPy/SciPy-compatible array library for GPU-accelerated computing wit
 
 Contributing to CuPy will help everyone in the Python/CUDA ecosystem as CuPy is becoming one of the key building blocks for major projects like [NVIDIA RAPIDS](https://rapids.ai/), [spaCy](https://spacy.io/), and [more](https://github.com/cupy/cupy/wiki/Projects-using-CuPy). You will also get in-depth knowledge of NumPy/SciPy functionality and specifications.
 
+**When submitting your proposal on the GSoC dashboard, please prefix your title with `CuPy: `.**
+
 ## Getting Started
 
 If you are new to CuPy and would like to become familiar with the codebase, take a look at the list of [good-first-issues](https://github.com/cupy/cupy/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22), [NumPy-compatible API tracker issue](https://github.com/cupy/cupy/issues/6078), and [SciPy-compatible API tracker issue](https://github.com/cupy/cupy/issues/6324), and try resolving or implementing one of them.
 
 We also recommend joining to CuPy Gitter chat ([gsoc23](https://gitter.im/cupy/gsoc23) room) and talking with mentors about your ideas.
-
-When submitting your proposal on the GSoC dashboard, please prefix your title with `CuPy: ` and choose `N/A` for "NumFOCUS proposal tag".
 
 ## Projects
 
