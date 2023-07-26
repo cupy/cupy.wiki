@@ -15,6 +15,7 @@ These templates are used as a TODO list for the dependency upgrade issue.
   - **Wheel Package Detection**: Add the package to the [duplicate detection](https://github.com/cupy/cupy/blob/master/cupy/_environment.py).
   - **Universal Wheel Package (`cupy-wheel`)**: Update the list of packages and detection logic in [universal_pkg](https://github.com/cupy/cupy/blob/master/install/universal_pkg/setup.py) (for v12 only)
 - [ ] Backport the above PR.
+- [ ] Update Rules to require CI added
 - [ ] Fix `cupy-release-tools` to support the new version.
 - [ ] Backport the above PR.
 - [ ] Fix documentation.
