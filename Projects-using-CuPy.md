@@ -89,3 +89,9 @@
 ### Others
 
 See [repositories tagged with cupy](https://github.com/search?o=desc&q=cupy&s=stars&type=Repositories) and [Dependents](https://github.com/cupy/cupy/network/dependents) to explore more projects using/supporting CuPy.
+
+## Major CuPy Forks
+
+* **[NCLPy](https://github.com/SX-Aurora/nlcpy)** by [NEC Corporation](https://www.nec.com/): CuPy for SX-Aurora TSUBASA
+* **[ClPy](https://github.com/fixstars/clpy)** by [Fixstars](https://us.fixstars.com/): CuPy for OpenCL (*inactive*)
+* **[cupy-ibmopt](https://pypi.org/project/cupy-ibmopt/)** by [IBM](https://www.ibm.com/): CuPy optimized for POWER architecture (*inactive*)
