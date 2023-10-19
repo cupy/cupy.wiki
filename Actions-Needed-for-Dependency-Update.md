@@ -73,14 +73,15 @@ When dropping support for the CUDA version, in addition to the task list above, 
 ## [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
 
 - [ ] Read Release Notes
-- [ ] Ask fastrlock to release wheels (e.g., https://github.com/scoder/fastrlock/issues/11)
+- [ ] Ask fastrlock to release wheels if needed (e.g., `https://github.com/scoder/fastrlock/issues/11`)
+- [ ] Install Python to Windows CI image (ask @kmaehashi)
 - [ ] Fix code and CI to support the new vesrion.
   - **FlexCI**: Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml` (note: Some Python libraries may not be supported with the newer versions of Python. In that case you should also limit the library version.)
   - **Package Metadata**: Update package classifier and `python_requires` tag (if needed) in `setup.py`.
 - [ ] Backport the above PR.
 - [ ] Fix `cupy-release-tools` to support the new version.
 - [ ] Backport the above PR.
-- [ ] Update Jenkins job configuration for ROCm wheel build (`other_cupy_release_builder`) (ask @kmaehashi)
+- [ ] Update matrix configuration in cupy-package-builder (*internal tool*)
 - [ ] Fix documentation.
   - Update Requirements section in the [Installation Guide](https://docs.cupy.dev/en/latest/install.html)
 - [ ] Backport the above PR.
