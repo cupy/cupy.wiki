@@ -10,6 +10,8 @@
 
 - **[Microsoft DeepSpeed](https://github.com/microsoft/DeepSpeed)**: Deep learning optimization library that makes distributed training easy, efficient, and effective
 
+- **[vLLM](https://github.com/vllm-project/vllm)**: Easy, fast, and cheap LLM serving for everyone
+
 ### Natural Language Processing
 
 - **[spaCy](https://github.com/explosion/spaCy)**: Industrial-strength Natural Language Processing (NLP) with Python and Cython
