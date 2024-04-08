@@ -50,7 +50,7 @@
 
 - **[xarray-spatial](https://github.com/makepath/xarray-spatial)**: Raster-based Spatial Analytics for Python
 
-- **[scikit-learn](https://github.com/scikit-learn/scikit-learn)**: Machine learning library built on top of SciPy (note: currently, CuPy support is available in specific algorithms only)
+- **[scikit-learn](https://github.com/scikit-learn/scikit-learn)**: Machine learning library built on top of SciPy (through [Array API support](https://scikit-learn.org/stable/modules/array_api.html))
 
 - **[TensorLy](https://github.com/tensorly/tensorly)**: Tensor Learning in Python
 
