@@ -7,12 +7,12 @@ pip install -e . -vvv
 mkdir cupy/.data
 cat << '_EOF_' > cupy/.data/_wheel.json
 {
-    "cuda": "11.3",
+    "cuda": "12.x",
     "packaging": "pip",
     "cutensor": {
-        "version": "1.3.1",
+        "version": "2.0.0",
         "filenames": [
-            "libcutensor.so.1.3.1"
+            "libcutensor.so.2.0.0"
         ]
     },
     "nccl": {
