@@ -4,7 +4,7 @@ See also: https://docs.cupy.dev/en/latest/contribution.html#tips-for-developers
 
 ```sh
 pip install -e . -vvv
-mkdir cupy/.data
+mkdir -p cupy/.data
 cat << '_EOF_' > cupy/.data/_wheel.json
 {
     "cuda": "12.x",
