@@ -54,6 +54,8 @@
 
 - **[TensorLy](https://github.com/tensorly/tensorly)**: Tensor Learning in Python
 
+- **[Zarr](https://github.com/zarr-developers/zarr-python)**: An implementation of chunked, compressed, N-dimensional arrays for Python.
+
 ### High-Performance Computing
 
 - **[Dask](https://github.com/dask/dask)**: Scalable analytics in Python
