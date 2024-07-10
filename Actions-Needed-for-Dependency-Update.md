@@ -13,7 +13,6 @@ These templates are used as a TODO list for the dependency upgrade issue.
   - **FP16 Headers**: Copy FP16 header files to `cupy/_core/include/cupy/_cuda/`, then update `cupy/_core/core.pyx` to use it (for major versions).
   - **Library Installer**: Update `cupyx/tools/install_library.py`.
   - **Wheel Package Detection**: Add the package to the [duplicate detection](https://github.com/cupy/cupy/blob/master/cupy/_environment.py).
-  - **Universal Wheel Package (`cupy-wheel`)**: Update the list of packages and detection logic in [universal_pkg](https://github.com/cupy/cupy/blob/master/install/universal_pkg/setup.py) (for v12 only)
 - [ ] Backport the above PR.
 - [ ] Update Rules to require CI added
 - [ ] Fix `cupy-release-tools` to support the new version.
