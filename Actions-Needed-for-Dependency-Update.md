@@ -3,7 +3,8 @@ These templates are used as a TODO list for the dependency upgrade issue.
 # CUDA
 
 ```
-## [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
+ ```[tasklist]
+### [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
 
 - [ ] Read [CUDA Release Notes](https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/index.html).
 - [ ] Update CUDA driver in FlexCI Windows image (ask @kmaehashi).
