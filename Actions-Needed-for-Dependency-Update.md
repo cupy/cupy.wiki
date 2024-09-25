@@ -37,7 +37,6 @@ When dropping support for the CUDA version, in addition to the task list above, 
 - [ ] Fix code and CI to support the new vesrion.
   - **FlexCI**: Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml`.
   - **Wheel Package Detection**: Add the package to the [duplicate detection](https://github.com/cupy/cupy/blob/master/cupy/_environment.py).
-  - **Universal Wheel Package (`cupy-wheel`)**: Update the list of packages and detection logic in [universal_pkg](https://github.com/cupy/cupy/blob/master/install/universal_pkg/setup.py).
 - [ ] Backport the above PR.
 - [ ] Update Jenkins job configuration for ROCm wheel build (`other_cupy_release_builder`) (ask @kmaehashi)
 - [ ] Fix `cupy-release-tools` to support the new version.
