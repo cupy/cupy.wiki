@@ -90,6 +90,10 @@
 
 - **[pytorch-qrnn](https://github.com/salesforce/pytorch-qrnn)**: Quasi-Recurrent Neural Network (QRNN) for PyTorch
 
+### Infrastructure
+
+- **[Kubernetes](https://github.com/kubernetes/kubernetes)**: Production-Grade Container Scheduling and Management (uses CuPy as a tool for [end-to-end testing of CUDA support](https://github.com/kubernetes/kubernetes/blob/4aeaf1e99e82da8334c0d6dddd848a194cd44b4f/test/e2e/node/gpu.go#L403-L450))
+
 ### Others
 
 See [repositories tagged with cupy](https://github.com/search?o=desc&q=cupy&s=stars&type=Repositories) and [Dependents](https://github.com/cupy/cupy/network/dependents) to explore more projects using/supporting CuPy.
