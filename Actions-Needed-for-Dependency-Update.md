@@ -70,7 +70,7 @@ When dropping support for the CUDA version, in addition to the task list above, 
 ## [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
 
 - [ ] Read Release Notes
-- [ ] Ask fastrlock to release wheels if needed (e.g., `https://github.com/scoder/fastrlock/issues/11`)
+- [ ] Check fastrlock compatbility (e.g., `https://github.com/scoder/fastrlock/issues/11`)
 - [ ] Install Python to Windows CI image (ask @kmaehashi)
 - [ ] Fix code and CI to support the new version.
   - **FlexCI**: Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml` (note: Some Python libraries may not be supported with the newer versions of Python. In that case you should also limit the library version.)
