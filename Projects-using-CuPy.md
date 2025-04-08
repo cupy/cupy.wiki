@@ -12,6 +12,8 @@
 
 - **[vLLM](https://github.com/vllm-project/vllm)**: Easy, fast, and cheap LLM serving for everyone
 
+- **[DALI](https://github.com/NVIDIA/DALI)**: GPU-accelerated library for data loading and pre-processing to accelerate deep learning applications
+
 ### Natural Language Processing
 
 - **[spaCy](https://github.com/explosion/spaCy)**: Industrial-strength Natural Language Processing (NLP) with Python and Cython
@@ -36,6 +38,12 @@
   - **[cuxfilter](https://github.com/rapidsai/cudf)**: Framework to connect web visualizations to GPU accelerated crossfiltering
   - **[kvikio](https://github.com/rapidsai/kvikio)**: C++ and Python bindings to cuFile
 
+- **[nvmath-python](https://github.com/NVIDIA/nvmath-python)**: NVIDIA Math Libraries for the Python Ecosystem
+
+- **[CUTLASS](https://github.com/NVIDIA/cutlass)**: CUDA Templates for Linear Algebra Subroutines
+
+- **[NVIDIA Warp](https://github.com/NVIDIA/warp)**: A Python framework for high performance GPU simulation and graphics
+
 - **[NVTabular](https://github.com/NVIDIA/NVTabular)**: Feature engineering and preprocessing library for tabular data
 
 - **[XGBoost](https://github.com/dmlc/xgboost)**: Scalable, Portable and Distributed Gradient Boosting Library
@@ -55,6 +63,12 @@
 - **[TensorLy](https://github.com/tensorly/tensorly)**: Tensor Learning in Python
 
 - **[Zarr](https://github.com/zarr-developers/zarr-python)**: An implementation of chunked, compressed, N-dimensional arrays for Python.
+
+- **[HewlettPackard/CAMPIE](https://github.com/HewlettPackard/CAMPIE)**: Fast and efficient simulation of CAM hardwares on CUDA
+
+- **[HewlettPackard/CountryCrab](https://github.com/HewlettPackard/CountryCrab)**: Distributed simulator for physics-inspired optimization solvers
+
+- **[transferwise/hisel](https://github.com/transferwise/hisel)**: Feature selection tool based on Hilbert-Schmidt Independence Criterion
 
 ### High-Performance Computing
 
@@ -89,6 +103,10 @@
 - **[3d-ken-burns](https://github.com/sniklaus/3d-ken-burns)**: 3D Ken Burns Effect from a Single Image using PyTorch
 
 - **[pytorch-qrnn](https://github.com/salesforce/pytorch-qrnn)**: Quasi-Recurrent Neural Network (QRNN) for PyTorch
+
+- **[sony/vct](https://github.com/sony/vct)**: VCT: Training Consistency Models with Variational Noise Coupling
+
+- **[NVIDIA Accelerated Computing Hub](https://github.com/NVIDIA/accelerated-computing-hub)**: NVIDIA curated collection of educational resources related to general purpose GPU programming
 
 ### Infrastructure
 
