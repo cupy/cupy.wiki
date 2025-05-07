@@ -88,6 +88,8 @@
 
 - **[quimb](https://github.com/jcmgray/quimb)**: Library for quantum information and many-body calculations
 
+- **[jpmorganchase/QOKit](https://github.com/jpmorganchase/QOKit)**: Fast CPU and GPU simulators for benchmarking the Quantum Approximate Optimization Algorithm
+
 ### Visualization
 
 - **[vaex](https://github.com/vaexio/vaex)**: High Performance Data Visualization
