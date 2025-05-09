@@ -108,6 +108,8 @@
 
 - **[sony/vct](https://github.com/sony/vct)**: VCT: Training Consistency Models with Variational Noise Coupling
 
+- **[apple/ml-pgdvs](https://github.com/apple/ml-pgdvs)**: Pseudo-Generalized Dynamic View Synthesis [ICLR 2024]
+
 - **[NVIDIA Accelerated Computing Hub](https://github.com/NVIDIA/accelerated-computing-hub)**: NVIDIA curated collection of educational resources related to general purpose GPU programming
 
 ### Infrastructure
