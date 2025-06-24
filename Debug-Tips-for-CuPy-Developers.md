@@ -3,41 +3,13 @@ See also: https://docs.cupy.dev/en/latest/contribution.html#tips-for-developers
 ### Checking CuPy Library Preloading Behavior
 
 ```sh
-pip install -e . -vvv
+pip install --no-build-isolation -e . -v
 mkdir -p cupy/.data
-cat << '_EOF_' > cupy/.data/_wheel.json
-{
-    "cuda": "12.x",
-    "packaging": "pip",
-    "cutensor": {
-        "version": "2.0.0",
-        "filenames": [
-            "libcutensor.so.2.0.0"
-        ]
-    },
-    "nccl": {
-        "version": "2.9.9",
-        "filenames": [
-            "libnccl.so.2.9.9"
-        ]
-    },
-    "cudnn": {
-        "version": "8.2.4",
-        "filenames": [
-            "libcudnn.so.8.2.4",
-            "libcudnn_ops_infer.so.8.2.4",
-            "libcudnn_ops_train.so.8.2.4",
-            "libcudnn_cnn_infer.so.8.2.4",
-            "libcudnn_cnn_train.so.8.2.4",
-            "libcudnn_adv_infer.so.8.2.4",
-            "libcudnn_adv_train.so.8.2.4"
-        ]
-    }
-}
-_EOF_
+python cupyx/tools/_generate_wheel_metadata.py --cuda 12.x --target Linux:x86_64 --library nccl > cupy/.data/_wheel.json
 ```
 
 ```console
+$ export CUPY_DEBUG_LIBRARY_LOAD=1
 $ python
 >>> import cupy
 >>> print(cupy._environment._get_preload_logs())
