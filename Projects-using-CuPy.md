@@ -26,6 +26,8 @@
 
 - **[py4DSTEM](https://github.com/py4dstem/py4DSTEM)**: Set of python tools for processing and analysis of four-dimensional scanning transmission electron microscopy (4D-STEM) data
 
+- **[MNE-Python](https://github.com/mne-tools/mne-python)**: MNE: Magnetoencephalography (MEG) and Electroencephalography (EEG) in Python
+
 ### Data Science
 
 - **[pomegranate](https://github.com/jmschrei/pomegranate)**: Fast, flexible and easy to use probabilistic modelling in Python
