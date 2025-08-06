@@ -1,9 +1,9 @@
 ### Users
 
 * [Getting Help](Getting-Help)
-* [Compatibility Matrix](https://docs.cupy.dev/en/latest/upgrade.html#compatibility-matrix)
+* [Compatibility Matrix ↗️](https://docs.cupy.dev/en/latest/upgrade.html#compatibility-matrix)
 * [Projects using CuPy](Projects-using-CuPy)
-* [Versioned Documentation](https://readthedocs.org/projects/cupy/)
+* [Versioned Documentation ↗️](https://readthedocs.org/projects/cupy/)
 
 ### Contributors
 
