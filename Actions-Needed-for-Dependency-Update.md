@@ -47,12 +47,12 @@ When dropping support for the CUDA version, in addition to the task list above, 
 - [ ] Implement or create an issue to support new features, if applicable.
 ```
 
-# CUDA Libraries (cuTENSOR / cuSPARSELt / NCCL / cuDNN)
+# CUDA Libraries (cuTENSOR / cuSPARSELt / NCCL)
 
 ```
 ## [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
 
-- [ ] Read Release Notes ([cuTENSOR](https://docs.nvidia.com/cuda/cutensor/index.html#changelog) / [cuSPARSELt](https://docs.nvidia.com/cuda/cusparselt/release_notes.html) / [cuDNN](https://docs.nvidia.com/deeplearning/cudnn/release-notes/index.html) / [NCCL](https://docs.nvidia.com/deeplearning/sdk/nccl-release-notes/index.html)).
+- [ ] Read Release Notes ([cuTENSOR](https://docs.nvidia.com/cuda/cutensor/index.html#changelog) / [cuSPARSELt](https://docs.nvidia.com/cuda/cusparselt/release_notes.html) / [NCCL](https://docs.nvidia.com/deeplearning/sdk/nccl-release-notes/index.html)).
 - [ ] Fix code and CI to support the new version.
   - **FlexCI**: Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml`.
   - **Library Installer**: Update `cupyx/tools/install_library.py`.
