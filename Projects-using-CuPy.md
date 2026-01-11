@@ -78,6 +78,8 @@
 
 - **[Ray](https://github.com/ray-project/ray/)**: An open source framework that provides a simple, universal API for building distributed applications
 
+- **[NVIDIA cuTile](https://github.com/nvidia/cutile-python)**: Parallel programming model for NVIDIA GPUs and a Python-based DSL
+
 ### Quantum Computing
 
 - **[NVIDIA cuQuantum](https://github.com/NVIDIA/cuQuantum)**: SDK of optimized libraries and tools for accelerating quantum computing workflows
