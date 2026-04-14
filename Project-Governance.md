@@ -38,7 +38,7 @@ Those triggering tests are required to check the content of the pull request to 
 
 Trigger phrases are:
 
-* `/test [comma-separated test tags (evaluated as AND condition)]` (e.g., `/test mini`): triggers FlexCI projects that matches the [tag](https://github.com/cupy/cupy/blob/master/.pfnci/config.tags.json)
+* `/test [comma-separated test tags (evaluated as AND condition)]` (e.g., `/test mini`): triggers PFN CI projects that matches the [tag](https://github.com/cupy/cupy/blob/master/.pfnci/config.tags.json)
 * `/test rocm`: triggers GitHub Actions (self-hosted runner).
 * `/test skip`: skips all GPU CIs
 * `/test force-skip`: ignore all test failures in previous `/test` executions - only use this when you are confident that the failure is unrelated to the pull request!
