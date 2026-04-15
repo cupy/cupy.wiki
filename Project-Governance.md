@@ -2,8 +2,9 @@
 
 |Role|[Organization Membership](https://github.com/orgs/cupy/people)|Organization Teams|Repository Privileges|
 |----|---------------|----|----------|
-|Admin|Owner|@cupy/maintainers, [@cupy/code-owners](https://github.com/orgs/cupy/teams/code-owners)|Admin, Push, CI Trigger|
-|Committer|Member|@cupy/external-committers, [@cupy/code-owners](https://github.com/orgs/cupy/teams/code-owners)|Push, CI Trigger|
+|Admin|Owner|@cupy/admin-team|(Committer) + Admin|
+|Committer|Member|@cupy/committer-team|(Triager) + PR Merge|
+|Triager|Member|@cupy/triage-team|(Reviewer) + Triage (e.g. changing labels on issues)|
 |Reviewer|Member|-|CI Trigger|
 |Contributor|-|-|-|
 
@@ -15,7 +16,7 @@
 
 **Committer** and **Reviewer** roles will be designated to active community participants by the consent of all members of the Core Team.
 
-The term "the Development Team" refers to a group of members with Admin, Committer, and Reviewer roles.
+The term "the Development Team" refers to a group of members with Admin, Committer, Triager, and Reviewer roles.
 
 All members of the Development Team are required to:
 
