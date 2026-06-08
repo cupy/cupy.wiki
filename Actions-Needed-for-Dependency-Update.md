@@ -6,9 +6,9 @@ These templates are used as a TODO list for the dependency upgrade issue.
 ### [Tasks](https://github.com/cupy/cupy/wiki/Actions-Needed-for-Dependency-Update)
 
 - [ ] Read [CUDA Release Notes](https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/index.html).
-- [ ] Update CUDA driver & Toolkit in the FlexCI Windows image (ask @kmaehashi).
+- [ ] Update CUDA driver & Toolkit in the PFN CI Windows image (ask @kmaehashi).
 - [ ] Fix code and CI to support the new version.
-  - **FlexCI**: Update `.pfnci/schema.yaml`, `.pfnci/matirx.yaml`, and `.pfnci/config.pbtxt`.
+  - **PFN CI**: Update `.pfnci/schema.yaml`, `.pfnci/matirx.yaml`, and `.pfnci/config.pbtxt`.
   - **Compute Capability Support**: Check [NVRTC Reference (--gpu-architecture option)](https://docs.nvidia.com/cuda/nvrtc/index.html#group__options) and [NVCC Reference (--generate-code)](https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html#options-for-steering-gpu-code-generation-generate-code), and if needed, change the maximum value of supported compute capability defined in [cupy/cuda/compiler.py](https://github.com/cupy/cupy/blob/master/cupy/cuda/compiler.py) (`nvrtc_max_compute_capability`) and `_cc_major_map` in `cupy/fft/_callback.pyx`. Also update the list of architectures in [_compiler.py](https://github.com/cupy/cupy/blob/master/install/cupy_builder/_compiler.py) (`arch_list`).
   - **Library Installer**: Update `cupyx/tools/install_library.py`.
   - **Wheel Package Detection**: Add the package to the [duplicate detection](https://github.com/cupy/cupy/blob/master/cupy/_environment.py).
@@ -34,7 +34,7 @@ When dropping support for the CUDA version, in addition to the task list above, 
 - [ ] Read [ROCm Release Notes](https://docs.amd.com/).
 - [ ] Update AMD driver in Self-Hosted CI infrastructure (ask @kmaehashi).
 - [ ] Fix code and CI to support the new version.
-  - **FlexCI**: Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml`.
+  - **PFN CI**: Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml`.
   - **Wheel Package Detection**: Add the package to the [duplicate detection](https://github.com/cupy/cupy/blob/master/cupy/_environment.py).
 - [ ] Backport the above PR.
 - [ ] Fix `cupy-release-tools` to support the new version.
@@ -54,7 +54,7 @@ When dropping support for the CUDA version, in addition to the task list above, 
 
 - [ ] Read Release Notes ([cuTENSOR](https://docs.nvidia.com/cuda/cutensor/index.html#changelog) / [cuSPARSELt](https://docs.nvidia.com/cuda/cusparselt/release_notes.html) / [NCCL](https://docs.nvidia.com/deeplearning/sdk/nccl-release-notes/index.html)).
 - [ ] Fix code and CI to support the new version.
-  - **FlexCI**: Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml`.
+  - **PFN CI**: Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml`.
   - **Library Installer**: Update `cupyx/tools/install_library.py`.
 - [ ] Backport the above PR.
 - [ ] Fix documentation.
@@ -71,7 +71,7 @@ When dropping support for the CUDA version, in addition to the task list above, 
 - [ ] Read Release Notes
 - [ ] Install Python to Windows CI image (ask @kmaehashi)
 - [ ] Fix code and CI to support the new version.
-  - **FlexCI**: Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml` (note: Some Python libraries may not be supported with the newer versions of Python. In that case you should also limit the library version.)
+  - **PFN CI**: Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml` (note: Some Python libraries may not be supported with the newer versions of Python. In that case you should also limit the library version.)
   - **Package Metadata**: Update package classifier and `python_requires` tag (if needed) in `setup.py`.
 - [ ] Backport the above PR.
 - [ ] Fix `cupy-release-tools` to support the new version.
@@ -89,7 +89,7 @@ When dropping support for the CUDA version, in addition to the task list above, 
 
 - [ ] Read [ChangeLog](http://docs.cython.org/en/latest/src/changes.html).
 - [ ] Fix code and CI to support the new version.
-  - **FlexCI**: Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml`.
+  - **PFN CI**: Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml`.
   - **Package Metadata**: Only when needed: change the minimum Cython version in `setup.py`.
 - [ ] Backport the above PR.
 - [ ] Fix `cupy-release-tools` to support the new version.
@@ -106,7 +106,7 @@ When dropping support for the CUDA version, in addition to the task list above, 
 
 - [ ] Read Release Notes.
 - [ ] Fix code and CI to support the new version.
-  - **FlexCI**: Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml`.
+  - **PFN CI**: Update `.pfnci/schema.yaml` and `.pfnci/matirx.yaml`.
   - **Update Requirements**: For NumPy/SciPy, bump the pinned minimum/maximum version in `pyproject.toml` (see #4773.)
 - [ ] Backport the above PR.
 - [ ] Fix documentation.
