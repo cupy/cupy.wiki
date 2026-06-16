@@ -1,38 +1,8 @@
 ## Projects using/supporting CuPy
 
-### Deep Learning
-
-- **[Chainer](https://github.com/chainer/chainer)**: Powerful, Flexible, and Intuitive Framework for Neural Networks
-
-- **[pytorch-pfn-extras](https://github.com/pfnet/pytorch-pfn-extras)**: Supplementary components to accelerate research and development in PyTorch
-
-- **[ffcv](https://github.com/libffcv/ffcv)**: Fast Forward Computer Vision - A drop-in data loading system that dramatically increases data throughput in model training
-
-- **[Microsoft DeepSpeed](https://github.com/microsoft/DeepSpeed)**: Deep learning optimization library that makes distributed training easy, efficient, and effective
-
-- **[vLLM](https://github.com/vllm-project/vllm)**: Easy, fast, and cheap LLM serving for everyone
-
-- **[DALI](https://github.com/NVIDIA/DALI)**: GPU-accelerated library for data loading and pre-processing to accelerate deep learning applications
-
-### Natural Language Processing
-
-- **[spaCy](https://github.com/explosion/spaCy)**: Industrial-strength Natural Language Processing (NLP) with Python and Cython
-
-- **[Thinc](https://github.com/explosion/thinc)**: Machine Learning library for NLP in Python
-
-### Bioinformatics
-
-- **[MONAI](https://github.com/Project-MONAI/MONAI)**: AI Toolkit for Healthcare Imaging
-
-- **[py4DSTEM](https://github.com/py4dstem/py4DSTEM)**: Set of python tools for processing and analysis of four-dimensional scanning transmission electron microscopy (4D-STEM) data
-
-- **[MNE-Python](https://github.com/mne-tools/mne-python)**: MNE: Magnetoencephalography (MEG) and Electroencephalography (EEG) in Python
-
 ### Data Science
 
-- **[pomegranate](https://github.com/jmschrei/pomegranate)**: Fast, flexible and easy to use probabilistic modelling in Python
-
-- **[NVIDIA RAPIDS](https://github.com/rapidsai/)**: Open GPU Data Science
+- **[NVIDIA RAPIDS](https://github.com/rapidsai/)**: GPU Accelerated Data Science
   - **[cuDF](https://github.com/rapidsai/cudf)**: GPU DataFrame library for loading, joining, aggregating, filtering, and otherwise manipulating data
   - **[cuML](https://github.com/rapidsai/cuml)**: Suite of libraries that implement machine learning algorithms and mathematical primitives functions
   - **[cuSignal](https://github.com/rapidsai/cusignal)**: GPU-accelerated signal processing library
@@ -71,6 +41,38 @@
 - **[HewlettPackard/CountryCrab](https://github.com/HewlettPackard/CountryCrab)**: Distributed simulator for physics-inspired optimization solvers
 
 - **[transferwise/hisel](https://github.com/transferwise/hisel)**: Feature selection tool based on Hilbert-Schmidt Independence Criterion
+
+### Bioinformatics
+
+- **[MONAI](https://github.com/Project-MONAI/MONAI)**: AI Toolkit for Healthcare Imaging
+
+- **[py4DSTEM](https://github.com/py4dstem/py4DSTEM)**: Set of python tools for processing and analysis of four-dimensional scanning transmission electron microscopy (4D-STEM) data
+
+- **[MNE-Python](https://github.com/mne-tools/mne-python)**: MNE: Magnetoencephalography (MEG) and Electroencephalography (EEG) in Python
+
+### Large Language Model (LLM)
+
+- **[vLLM](https://github.com/vllm-project/vllm)**: Easy, fast, and cheap LLM serving for everyone
+
+- **[LMCache](https://github.com/LMCache/LMCache/)**: A KV Cache Management Layer for Scalable LLM Inference
+
+### Natural Language Processing
+
+- **[spaCy](https://github.com/explosion/spaCy)**: Industrial-strength Natural Language Processing (NLP) with Python and Cython
+
+- **[Thinc](https://github.com/explosion/thinc)**: Machine Learning library for NLP in Python
+
+### Deep Learning
+
+- **[ffcv](https://github.com/libffcv/ffcv)**: Fast Forward Computer Vision - A drop-in data loading system that dramatically increases data throughput in model training
+
+- **[Microsoft DeepSpeed](https://github.com/microsoft/DeepSpeed)**: Deep learning optimization library that makes distributed training easy, efficient, and effective
+
+- **[NVIDIA DALI](https://github.com/NVIDIA/DALI)**: GPU-accelerated library for data loading and pre-processing to accelerate deep learning applications
+
+- **[Chainer](https://github.com/chainer/chainer)**: Powerful, Flexible, and Intuitive Framework for Neural Networks
+
+- **[pytorch-pfn-extras](https://github.com/pfnet/pytorch-pfn-extras)**: Supplementary components to accelerate research and development in PyTorch
 
 ### High-Performance Computing
 
@@ -112,7 +114,7 @@
 
 - **[sony/vct](https://github.com/sony/vct)**: VCT: Training Consistency Models with Variational Noise Coupling
 
-- **[apple/ml-pgdvs](https://github.com/apple/ml-pgdvs)**: Pseudo-Generalized Dynamic View Synthesis [ICLR 2024]
+- **[apple/ml-pgdvs](https://github.com/apple/ml-pgdvs)**: Pseudo-Generalized Dynamic View Synthesis from a Video
 
 - **[NVIDIA Accelerated Computing Hub](https://github.com/NVIDIA/accelerated-computing-hub)**: NVIDIA curated collection of educational resources related to general purpose GPU programming
 
