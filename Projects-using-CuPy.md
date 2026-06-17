@@ -90,7 +90,7 @@
 
 - **[NVIDIA NCCL](https://github.com/NVIDIA/nccl)**: Optimized primitives for collective multi-GPU communication
 
-- **[Microsoft MSCCL++]https://github.com/microsoft/mscclpp)**: A GPU-driven communication stack for scalable AI applications
+- **[Microsoft MSCCL++](https://github.com/microsoft/mscclpp)**: A GPU-driven communication stack for scalable AI applications
 
 ### Quantum Computing
 
