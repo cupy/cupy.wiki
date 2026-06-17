@@ -132,7 +132,7 @@
 
 - **[NVIDIA Accelerated Computing Hub](https://github.com/NVIDIA/accelerated-computing-hub)**: NVIDIA curated collection of educational resources related to general purpose GPU programming
 
-- **[AI Systems Performance Engineering](https://github.com/cfregly/ai-performance-engineering)**: Optimizing Model Training and Inference Workloads with GPUs, CUDA, and PyTorch
+- **[AI Systems Performance Engineering (O'Reilly)](https://github.com/cfregly/ai-performance-engineering)**: Optimizing Model Training and Inference Workloads with GPUs, CUDA, and PyTorch
 
 - **[NVIDIA/cuda-samples](https://github.com/NVIDIA/cuda-samples)**: Samples for CUDA Developers which demonstrates features in CUDA Toolkit
 
