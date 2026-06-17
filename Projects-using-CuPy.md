@@ -58,7 +58,7 @@
 
 - **[LMCache](https://github.com/LMCache/LMCache/)**: A KV Cache Management Layer for Scalable LLM Inference
 
-- **[LightLLM]**(https://github.com/ModelTC/LightLLM): Python-based LLM (Large Language Model) inference and serving framework
+- **[LightLLM](https://github.com/ModelTC/LightLLM)**: Python-based LLM (Large Language Model) inference and serving framework
 
 - **[huawei-csl/KVarN](https://github.com/huawei-csl/KVarN)**: Native vLLM KV-cache quantization backend for your agents
 
