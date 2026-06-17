@@ -42,6 +42,8 @@
 
 - **[transferwise/hisel](https://github.com/transferwise/hisel)**: Feature selection tool based on Hilbert-Schmidt Independence Criterion
 
+- **[CV-CUDA](https://github.com/CVCUDA/CV-CUDA)**: Open-source, GPU accelerated library for cloud-scale image processing and computer vision
+
 ### Bioinformatics
 
 - **[MONAI](https://github.com/Project-MONAI/MONAI)**: AI Toolkit for Healthcare Imaging
@@ -55,6 +57,10 @@
 - **[vLLM](https://github.com/vllm-project/vllm)**: Easy, fast, and cheap LLM serving for everyone
 
 - **[LMCache](https://github.com/LMCache/LMCache/)**: A KV Cache Management Layer for Scalable LLM Inference
+
+- **[LightLLM]**(https://github.com/ModelTC/LightLLM): Python-based LLM (Large Language Model) inference and serving framework
+
+- **[huawei-csl/KVarN](https://github.com/huawei-csl/KVarN)**: Native vLLM KV-cache quantization backend for your agents
 
 ### Natural Language Processing
 
@@ -81,6 +87,10 @@
 - **[Ray](https://github.com/ray-project/ray/)**: An open source framework that provides a simple, universal API for building distributed applications
 
 - **[NVIDIA cuTile](https://github.com/nvidia/cutile-python)**: Parallel programming model for NVIDIA GPUs and a Python-based DSL
+
+- **[NVIDIA NCCL](https://github.com/NVIDIA/nccl)**: Optimized primitives for collective multi-GPU communication
+
+- **[Microsoft MSCCL++]https://github.com/microsoft/mscclpp)**: A GPU-driven communication stack for scalable AI applications
 
 ### Quantum Computing
 
@@ -116,7 +126,15 @@
 
 - **[apple/ml-pgdvs](https://github.com/apple/ml-pgdvs)**: Pseudo-Generalized Dynamic View Synthesis from a Video
 
+- **[villa](https://github.com/ScrollPrize/villa)**: Vesuvius Challenge
+
+### Books and Education Materials
+
 - **[NVIDIA Accelerated Computing Hub](https://github.com/NVIDIA/accelerated-computing-hub)**: NVIDIA curated collection of educational resources related to general purpose GPU programming
+
+- **[AI Systems Performance Engineering](https://github.com/cfregly/ai-performance-engineering)**: Optimizing Model Training and Inference Workloads with GPUs, CUDA, and PyTorch
+
+- **[NVIDIA/cuda-samples](https://github.com/NVIDIA/cuda-samples)**: Samples for CUDA Developers which demonstrates features in CUDA Toolkit
 
 ### Infrastructure
 
