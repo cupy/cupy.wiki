@@ -42,7 +42,7 @@ Trigger phrases are:
 * `/test [comma-separated test tags (evaluated as AND condition)]` (e.g., `/test mini`): triggers PFN CI projects that matches the [tag](https://github.com/cupy/cupy/blob/master/.pfnci/config.tags.json)
 * `/test rocm`: triggers GitHub Actions (self-hosted runner).
 * `/test skip`: skips all CI stages, including building, testing (on GPU CIs), and doc building
-* `/test doc-only`: minimal work is performed to build and publish doc preview
+* `/test doc-only`: minimal work is performed to build and publish doc preview; no GPU testing
 * `/test force-skip`: ignore all test failures in previous `/test` executions - only use this when you are confident that the failure is unrelated to the pull request!
 
 To trigger CIs, the visibility of the [CuPy organization membership](https://github.com/orgs/cupy/people) must be [set to Public](https://docs.github.com/en/github/setting-up-and-managing-your-github-user-account/publicizing-or-hiding-organization-membership).
